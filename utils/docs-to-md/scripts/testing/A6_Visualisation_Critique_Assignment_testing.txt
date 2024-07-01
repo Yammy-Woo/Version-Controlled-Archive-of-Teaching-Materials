@@ -1,0 +1,2285 @@
+{
+    "title": "A6 Visualisation Critique Assignment",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 41,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 41,
+                            "textRun": {
+                                "content": "CA273 Visualisation Critique Assignment\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.k7okp16bmeza",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 41,
+                "endIndex": 42,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 41,
+                            "endIndex": 42,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 42,
+                "endIndex": 69,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 42,
+                            "endIndex": 49,
+                            "textRun": {
+                                "content": "Marks: ",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 49,
+                            "endIndex": 69,
+                            "textRun": {
+                                "content": "20% of module total\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 69,
+                "endIndex": 98,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 69,
+                            "endIndex": 73,
+                            "textRun": {
+                                "content": "Due:",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 73,
+                            "endIndex": 98,
+                            "textRun": {
+                                "content": " 8th December 2024 23:59\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 98,
+                "endIndex": 134,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 98,
+                            "endIndex": 110,
+                            "textRun": {
+                                "content": "Submission: ",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 110,
+                            "endIndex": 134,
+                            "textRun": {
+                                "content": "upload PDF file to loop\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 134,
+                "endIndex": 306,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 134,
+                            "endIndex": 143,
+                            "textRun": {
+                                "content": "Objective",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 143,
+                            "endIndex": 306,
+                            "textRun": {
+                                "content": ": Analyse and critique the effectiveness of three visualisations, suggest improvements to one and summarise your findings and recommendations in a written report.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 306,
+                "endIndex": 307,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 306,
+                            "endIndex": 307,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 307,
+                "endIndex": 450,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 307,
+                            "endIndex": 450,
+                            "textRun": {
+                                "content": "[1] For each of the three visualisations, deconstruct, analyse, and critique the effectiveness. For example, you could consider the following:\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 450,
+                "endIndex": 500,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 450,
+                            "endIndex": 500,
+                            "textRun": {
+                                "content": "Message, Medium & Audience and communication goal\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.lflawep5au89",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 500,
+                "endIndex": 529,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 500,
+                            "endIndex": 529,
+                            "textRun": {
+                                "content": "Visual encoding methods used\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.lflawep5au89",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 529,
+                "endIndex": 577,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 529,
+                            "endIndex": 577,
+                            "textRun": {
+                                "content": "Use of colour, layout and other visual elements\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.lflawep5au89",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 577,
+                "endIndex": 594,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 577,
+                            "endIndex": 594,
+                            "textRun": {
+                                "content": "Use of attention\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.lflawep5au89",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 594,
+                "endIndex": 634,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 594,
+                            "endIndex": 634,
+                            "textRun": {
+                                "content": "Score according to Evergreen’s criteria\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.lflawep5au89",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 634,
+                "endIndex": 668,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 634,
+                            "endIndex": 668,
+                            "textRun": {
+                                "content": "Your opinion on its effectiveness\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.lflawep5au89",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 668,
+                "endIndex": 810,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 668,
+                            "endIndex": 810,
+                            "textRun": {
+                                "content": "You should include references and citations to websites, textbooks or articles as appropriate to justify your comments (footnotes are fine). \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 810,
+                "endIndex": 811,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 810,
+                            "endIndex": 811,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 811,
+                "endIndex": 1035,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 811,
+                            "endIndex": 822,
+                            "textRun": {
+                                "content": "[2] Choose ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 822,
+                            "endIndex": 825,
+                            "textRun": {
+                                "content": "one",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 825,
+                            "endIndex": 1035,
+                            "textRun": {
+                                "content": " of the graphs and suggest how you would improve the effectiveness. Include a sketch or mockup (using pen/paper, powerpoint, or dummy data in any tool) and refer to your critique to justify your improvements. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1035,
+                "endIndex": 1036,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1035,
+                            "endIndex": 1036,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1036,
+                "endIndex": 1072,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1036,
+                            "endIndex": 1072,
+                            "textRun": {
+                                "content": "Criteria: (marked out of 100 → 20%)\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1072,
+                "endIndex": 1174,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1072,
+                            "endIndex": 1174,
+                            "textRun": {
+                                "content": "Application of visualisation theory and guidelines to deconstruct and analyse the visualisations [30]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.rrkfk9ohdvqd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1174,
+                "endIndex": 1278,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1174,
+                            "endIndex": 1278,
+                            "textRun": {
+                                "content": "Referencing of experts, textbooks, design rules or other external sources to justify your comments [30]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.rrkfk9ohdvqd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1278,
+                "endIndex": 1314,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1278,
+                            "endIndex": 1314,
+                            "textRun": {
+                                "content": "Suggestions for improved graph [20]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.rrkfk9ohdvqd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1314,
+                "endIndex": 1341,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1314,
+                            "endIndex": 1341,
+                            "textRun": {
+                                "content": "sensible, valid, justified\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.rrkfk9ohdvqd",
+                        "nestingLevel": 1,
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 1341,
+                "endIndex": 1382,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1341,
+                            "endIndex": 1382,
+                            "textRun": {
+                                "content": "Quality of writing and presentation [20]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.rrkfk9ohdvqd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1382,
+                "endIndex": 1466,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1382,
+                            "endIndex": 1466,
+                            "textRun": {
+                                "content": "Structure, paragraphs, bullet points, use of headings/bold/tables, clear conclusion\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.rrkfk9ohdvqd",
+                        "nestingLevel": 1,
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 1466,
+                "endIndex": 1467,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1466,
+                            "endIndex": 1467,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1467,
+                "endIndex": 1659,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1467,
+                            "endIndex": 1474,
+                            "textRun": {
+                                "content": "Length:",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1474,
+                            "endIndex": 1659,
+                            "textRun": {
+                                "content": " The report should be 4-5 pages in length -- one page per visualisation with critique of ~400 words each, including the visualisation, -- and one page for your suggested improvements. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1659,
+                "endIndex": 1660,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1659,
+                            "endIndex": 1660,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1660,
+                "endIndex": 1662,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1660,
+                            "endIndex": 1661,
+                            "pageBreak": {
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1661,
+                            "endIndex": 1662,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1662,
+                "endIndex": 1678,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1662,
+                            "endIndex": 1677,
+                            "textRun": {
+                                "content": "Visualisation 1",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1677,
+                            "endIndex": 1678,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1678,
+                "endIndex": 1680,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1678,
+                            "endIndex": 1679,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.9m7orbc5o0zt",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1679,
+                            "endIndex": 1680,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1680,
+                "endIndex": 1821,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1680,
+                            "endIndex": 1821,
+                            "textRun": {
+                                "content": "Source: simulation example of taste test reports for a company creating a new yoghurt product from “Let’s Practise” Cole Nussbaumer Knaflic \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1821,
+                "endIndex": 1822,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1821,
+                            "endIndex": 1822,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1822,
+                "endIndex": 1823,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1822,
+                            "endIndex": 1823,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1823,
+                "endIndex": 1839,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1823,
+                            "endIndex": 1839,
+                            "textRun": {
+                                "content": "Visualisation 2\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1839,
+                "endIndex": 1840,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1839,
+                            "endIndex": 1840,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1840,
+                "endIndex": 1842,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1840,
+                            "endIndex": 1841,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.r098fb6j0iw8",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1841,
+                            "endIndex": 1842,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1842,
+                "endIndex": 2025,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1842,
+                            "endIndex": 2024,
+                            "textRun": {
+                                "content": "Source: simulation created in Excel based on estimated communications over an academic year. Eg: 1 email or 1 Class (lecture, tutorial or lab) or 1 exercise on loop = 1 Communication",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2024,
+                            "endIndex": 2025,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2025,
+                "endIndex": 2028,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2025,
+                            "endIndex": 2026,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2026,
+                            "endIndex": 2027,
+                            "pageBreak": {
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2027,
+                            "endIndex": 2028,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2028,
+                "endIndex": 2044,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2028,
+                            "endIndex": 2044,
+                            "textRun": {
+                                "content": "Visualisation 3\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2044,
+                "endIndex": 2045,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2044,
+                            "endIndex": 2045,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2045,
+                "endIndex": 2047,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2045,
+                            "endIndex": 2046,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.ibtfrqb0ha4d",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2046,
+                            "endIndex": 2047,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2047,
+                "endIndex": 2049,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2047,
+                            "endIndex": 2048,
+                            "pageBreak": {
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2048,
+                            "endIndex": 2049,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2049,
+                "endIndex": 2050,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2049,
+                            "endIndex": 2050,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.lflawep5au89": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%0",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%1",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%2",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%3",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%4",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%5",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%6",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%7",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%8",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.rrkfk9ohdvqd": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4Lt2Es73BXDQjYvlub487XBy52tQnZ7W8IamVyrdQXUWeXjfAaBS_cjFLeL3bGeltr9czVxWWbYYuiE9hA",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "inlineObjects": {
+        "kix.9m7orbc5o0zt": {
+            "objectId": "kix.9m7orbc5o0zt",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXeQw6oqr7-SRD8QudVdN3jMqNYWbuXGrTgSm1ze2ZOp4DjhJA4QGcCLUU-EV7X1DDFd3i_e0--vCdCjP0YyzW70EtC_-tB0tcnC9w4Jje02NPvcI5CugoRPNY2QcTRLUsUzq2senVluNBS_W0eFaBbVQifs?key=6PYWSmkJLGjJ_j20K836kw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 292,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.ibtfrqb0ha4d": {
+            "objectId": "kix.ibtfrqb0ha4d",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXctEC-ccuz2rEGBu7XIX9MmGMk86Ou7zRRw7j9tFbHNMLb72MZIwkzaVvF7hq1iYHWczKdFpPeShUa9gRmHerBwC2IylqBX-1P8YmDtKCVIjnrYzeO5BnzMRzUG4Cu1hEDm5FBsHMrV9RGg9iB8OpuFVrs?key=6PYWSmkJLGjJ_j20K836kw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 546,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 423,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.r098fb6j0iw8": {
+            "objectId": "kix.r098fb6j0iw8",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXfEzRSjgVzWyZlh-fpjvUIq0E4y4oijg0lV3DV4JED9P_PsHziP9EHpLY5YRJUKAWL5NW5HfmGx8zD7E6PA8oWqS2d9YmANsnEtyYqHnKk0acBywY7ahW2LXMoNVAIl-tBUiaXj7WjHtg0kF27YXoE8QwB-?key=6PYWSmkJLGjJ_j20K836kw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 267,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        }
+    },
+    "documentId": "1B32jBiMQH7Scg_BDKBPywGaF671IwHFSPFsTCKhv69Y"
+}

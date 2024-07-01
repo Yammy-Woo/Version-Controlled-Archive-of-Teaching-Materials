@@ -1,0 +1,2916 @@
+{
+    "title": "08 What makes a “good” visualisation",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 37,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 37,
+                            "textRun": {
+                                "content": "What makes a “good” visualisation? \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.llin3unmr4ra",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 37,
+                "endIndex": 38,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 37,
+                            "endIndex": 38,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 38,
+                "endIndex": 447,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 38,
+                            "endIndex": 55,
+                            "textRun": {
+                                "content": "Clearly the term ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 55,
+                            "endIndex": 59,
+                            "textRun": {
+                                "content": "good",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 59,
+                            "endIndex": 167,
+                            "textRun": {
+                                "content": " can’t really be applied to a visualisation (let’s not get philosophical here!) but what we really mean is “",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 167,
+                            "endIndex": 219,
+                            "textRun": {
+                                "content": "what makes a visualisation successful or effective?”",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 219,
+                            "endIndex": 447,
+                            "textRun": {
+                                "content": ". That is, the message is clearly communicated through the medium (and the associated design choices) from the sender and understood and acted upon by the receiver (audience). We will return to this again when we look more at: \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 447,
+                "endIndex": 513,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 447,
+                            "endIndex": 513,
+                            "textRun": {
+                                "content": "How humans see and therefore what impact design choices can have,\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4c18sd6bxrwz",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 513,
+                "endIndex": 569,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 513,
+                            "endIndex": 569,
+                            "textRun": {
+                                "content": "How to encode data (numbers) into visual languages and \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4c18sd6bxrwz",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 569,
+                "endIndex": 601,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 569,
+                            "endIndex": 601,
+                            "textRun": {
+                                "content": "How to gain and lose attention.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4c18sd6bxrwz",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 601,
+                "endIndex": 602,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 601,
+                            "endIndex": 602,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 602,
+                "endIndex": 834,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 602,
+                            "endIndex": 834,
+                            "textRun": {
+                                "content": "For now let’s consult some experts (statisticians, data journalists, visualisation consultants and authors) and see what sort of terms and concepts they say are important for good visual communication starting with a visualisation.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 834,
+                "endIndex": 836,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 834,
+                            "endIndex": 835,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.t0kqbfz0cwyt",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 835,
+                            "endIndex": 836,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 836,
+                "endIndex": 939,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 836,
+                            "endIndex": 939,
+                            "textRun": {
+                                "content": "Figure: Information is Beautiful graphic on What Makes a Good Visualization? (David McCandless, 2014).\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 939,
+                "endIndex": 940,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 939,
+                            "endIndex": 940,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 940,
+                "endIndex": 1586,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 940,
+                            "endIndex": 1017,
+                            "textRun": {
+                                "content": "The image above is a visualisation (specifically a Venn diagram) created by [",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1017,
+                            "endIndex": 1033,
+                            "textRun": {
+                                "content": "David McCandless",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://davidmccandless.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1033,
+                            "endIndex": 1579,
+                            "textRun": {
+                                "content": " from his book “Knowledge is Beautiful” (2014) that tries to capture the important aspects (as he views them) of a successful visualisation. He defines these as the intersection of information (data), story (concept), goal (function) and visual form (metaphor). Notice that the intersections that don’t include all options are still useful and valid outcomes (art, template, prototype, etc.) except for two combinations (boring, useless). Can you see which combinations McCandless feels don’t have value? Explore a larger version of this graphic ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1579,
+                            "endIndex": 1583,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1583,
+                            "endIndex": 1586,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1586,
+                "endIndex": 1587,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1586,
+                            "endIndex": 1587,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1587,
+                "endIndex": 1686,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1587,
+                            "endIndex": 1686,
+                            "textRun": {
+                                "content": "What do other data visualisation experts and practitioners have to say about “good” visualisation?\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1686,
+                "endIndex": 1687,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1686,
+                            "endIndex": 1687,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1687,
+                "endIndex": 1816,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1687,
+                            "endIndex": 1699,
+                            "textRun": {
+                                "content": "Edward Tufte",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://en.wikipedia.org/wiki/Edward_Tufte"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1699,
+                            "endIndex": 1700,
+                            "textRun": {
+                                "content": ":",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1700,
+                            "endIndex": 1815,
+                            "textRun": {
+                                "content": " statistician who is widely regarded as a pioneer in the field of information visualisation. Tufte states that the:",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1815,
+                            "endIndex": 1816,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1816,
+                "endIndex": 1881,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1816,
+                            "endIndex": 1881,
+                            "textRun": {
+                                "content": "“Viewer should “think about substance rather than methodology …”\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1881,
+                "endIndex": 1882,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1881,
+                            "endIndex": 1882,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1882,
+                "endIndex": 2016,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1882,
+                            "endIndex": 2016,
+                            "textRun": {
+                                "content": "“Graphical excellence … gives the viewer the greatest number of ideas in the shortest time with the least ink in the smallest space”.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2016,
+                "endIndex": 2017,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2016,
+                            "endIndex": 2017,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2017,
+                "endIndex": 2071,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2017,
+                            "endIndex": 2028,
+                            "textRun": {
+                                "content": "Stephen Few",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://www.perceptualedge.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2028,
+                            "endIndex": 2029,
+                            "textRun": {
+                                "content": ":",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2029,
+                            "endIndex": 2071,
+                            "textRun": {
+                                "content": " data visualisation consultant and author\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2071,
+                "endIndex": 2236,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2071,
+                            "endIndex": 2236,
+                            "textRun": {
+                                "content": "Well told stories - simple, seamless, informative, true, contextual, familiar, concrete, personal, emotional, actionable, sequential. (“Show Me the Numbers” (2012))\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2236,
+                "endIndex": 2237,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2236,
+                            "endIndex": 2237,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2237,
+                "endIndex": 2365,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2237,
+                            "endIndex": 2260,
+                            "textRun": {
+                                "content": "Cole Nussbaumer Knaflic",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://www.storytellingwithdata.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2260,
+                            "endIndex": 2365,
+                            "textRun": {
+                                "content": ": data visualisation consultant and author, formerly worked in banking, private equity firms and Google.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2365,
+                "endIndex": 2542,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2365,
+                            "endIndex": 2535,
+                            "textRun": {
+                                "content": "“Data visualization is the process of turning information into pictures for a specific purpose.” The important components are Process, Information, Pictures and Purpose (",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2535,
+                            "endIndex": 2539,
+                            "textRun": {
+                                "content": "2020",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://www.storytellingwithdata.com/blog/2020/6/28/what-is-data-visualization"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2539,
+                            "endIndex": 2542,
+                            "textRun": {
+                                "content": ").\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2542,
+                "endIndex": 2727,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2542,
+                            "endIndex": 2612,
+                            "textRun": {
+                                "content": "Interview with Knaflic and Andy Cosgreave (Tableau evangelist) giving ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2612,
+                            "endIndex": 2645,
+                            "textRun": {
+                                "content": "3 tips for storytelling with data",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.tableau.com/about/blog/2019/12/3-tips-storytelling-data-conversation-cole-nussbaumer-knaflic"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2645,
+                            "endIndex": 2650,
+                            "textRun": {
+                                "content": " and ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2650,
+                            "endIndex": 2660,
+                            "textRun": {
+                                "content": "Knaflic’s ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2660,
+                            "endIndex": 2668,
+                            "textRun": {
+                                "content": "response",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://www.storytellingwithdata.com/blog/2011/07/what-makes-good-data-visualization#:~:text=Here%20is%20David%20McCandless'%20take,continue%20to%20learn%20and%20iterate"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2668,
+                            "endIndex": 2727,
+                            "textRun": {
+                                "content": " to an earlier version of the above graphic by McCandless.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2727,
+                "endIndex": 2728,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2727,
+                            "endIndex": 2728,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2728,
+                "endIndex": 2790,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2728,
+                            "endIndex": 2747,
+                            "textRun": {
+                                "content": "Stephanie Evergreen",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://stephanieevergreen.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2747,
+                            "endIndex": 2790,
+                            "textRun": {
+                                "content": ": data visualisation consultant and author\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2790,
+                "endIndex": 2851,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2790,
+                            "endIndex": 2851,
+                            "textRun": {
+                                "content": "use a “research-based approach to visualization and design”.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2851,
+                "endIndex": 2852,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2851,
+                            "endIndex": 2852,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2852,
+                "endIndex": 2925,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2852,
+                            "endIndex": 2865,
+                            "textRun": {
+                                "content": "Alberto Cairo",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://albertocairo.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2865,
+                            "endIndex": 2918,
+                            "textRun": {
+                                "content": ": visual data journalism, read a profile of his work ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2918,
+                            "endIndex": 2922,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://news.microsoft.com/stories/data/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2922,
+                            "endIndex": 2925,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2925,
+                "endIndex": 3021,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2925,
+                            "endIndex": 3021,
+                            "textRun": {
+                                "content": "“Above all else, visualizations — when done right — are a vehicle of clarification and truth.” \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3021,
+                "endIndex": 3022,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3021,
+                            "endIndex": 3022,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3022,
+                "endIndex": 3118,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3022,
+                            "endIndex": 3035,
+                            "textRun": {
+                                "content": "Gregor Aitsch",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://driven-by-data.net/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3035,
+                            "endIndex": 3118,
+                            "textRun": {
+                                "content": ": former graphics editor of the New York Times, now Co-Founder/CTO at Datawrapper.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3118,
+                "endIndex": 3160,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3118,
+                            "endIndex": 3160,
+                            "textRun": {
+                                "content": "“Know the rules, before you break them …”\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3160,
+                "endIndex": 3161,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3160,
+                            "endIndex": 3161,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3161,
+                "endIndex": 3252,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3161,
+                            "endIndex": 3170,
+                            "textRun": {
+                                "content": "Andy Kirk",
+                                "textStyle": {
+                                    "bold": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.visualisingdata.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3170,
+                            "endIndex": 3252,
+                            "textRun": {
+                                "content": ": freelance data visualisation specialist, author of “Data Visualisation” (2016).\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3252,
+                "endIndex": 3253,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3252,
+                            "endIndex": 3253,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3253,
+                "endIndex": 3326,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3253,
+                            "endIndex": 3326,
+                            "textRun": {
+                                "content": "According to Kirk (2016) the principles of Good Data Visualisations are:\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3326,
+                "endIndex": 3338,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3326,
+                            "endIndex": 3338,
+                            "textRun": {
+                                "content": "Trustworthy\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3338,
+                "endIndex": 3387,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3338,
+                            "endIndex": 3387,
+                            "textRun": {
+                                "content": "Don’t use inappropriate colour palettes or fonts\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3387,
+                "endIndex": 3437,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3387,
+                            "endIndex": 3437,
+                            "textRun": {
+                                "content": "Don’t include unnecessary chart junk (decoration)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3437,
+                "endIndex": 3448,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3437,
+                            "endIndex": 3448,
+                            "textRun": {
+                                "content": "Accessible\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3448,
+                "endIndex": 3474,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3448,
+                            "endIndex": 3474,
+                            "textRun": {
+                                "content": "Useful and understandable\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3474,
+                "endIndex": 3523,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3474,
+                            "endIndex": 3523,
+                            "textRun": {
+                                "content": "Reward vs Effort (complexity is sometimes okay!)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3523,
+                "endIndex": 3531,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3523,
+                            "endIndex": 3531,
+                            "textRun": {
+                                "content": "Elegant\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3531,
+                "endIndex": 3572,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3531,
+                            "endIndex": 3572,
+                            "textRun": {
+                                "content": "Thorough (get this little details right)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3572,
+                "endIndex": 3580,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3572,
+                            "endIndex": 3580,
+                            "textRun": {
+                                "content": "Stylish\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.kcpmjqwl0fbq",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3580,
+                "endIndex": 3581,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3580,
+                            "endIndex": 3581,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3581,
+                "endIndex": 4069,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3581,
+                            "endIndex": 4069,
+                            "textRun": {
+                                "content": "There’s a huge number of resources, opinions, blog posts, interviews, twitter accounts, books, videos, training seminars and more on data visualisation. Even within this small selected group of practitioners there are dissenting opinions on what makes a good data visualisation. This is why it can be tricky to create a definitive and absolute list of what makes a “good” visualisation. Is it the simplicity of Tufte/Few or the data-driven focus of Cairo or the storytelling of Knaflic? \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4069,
+                "endIndex": 4070,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4069,
+                            "endIndex": 4070,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4070,
+                "endIndex": 4231,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4070,
+                            "endIndex": 4231,
+                            "textRun": {
+                                "content": "Can you identify a few key principles that you want to remember? Is there anyone else who you are aware of that’s doing interesting work in data visualisation? \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4231,
+                "endIndex": 4232,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4231,
+                            "endIndex": 4232,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4232,
+                "endIndex": 4243,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4232,
+                            "endIndex": 4243,
+                            "textRun": {
+                                "content": "References\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4243,
+                "endIndex": 4244,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4243,
+                            "endIndex": 4244,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4244,
+                "endIndex": 4323,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4244,
+                            "endIndex": 4261,
+                            "textRun": {
+                                "content": "Kirk, A., 2016. *",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4261,
+                            "endIndex": 4315,
+                            "textRun": {
+                                "content": "Data visualisation: A handbook for data driven design*",
+                                "textStyle": {
+                                    "italic": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4315,
+                            "endIndex": 4322,
+                            "textRun": {
+                                "content": ". Sage.",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4322,
+                            "endIndex": 4323,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4323,
+                "endIndex": 4324,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4323,
+                            "endIndex": 4324,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4324,
+                "endIndex": 4397,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4324,
+                            "endIndex": 4347,
+                            "textRun": {
+                                "content": "McCandless, D., 2014. *",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4347,
+                            "endIndex": 4370,
+                            "textRun": {
+                                "content": "Knowledge is beautiful*",
+                                "textStyle": {
+                                    "italic": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4370,
+                            "endIndex": 4397,
+                            "textRun": {
+                                "content": ". London: William Collins.\n",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4397,
+                "endIndex": 4398,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4397,
+                            "endIndex": 4398,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4398,
+                "endIndex": 4513,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4398,
+                            "endIndex": 4461,
+                            "textRun": {
+                                "content": "Tufte, E. 2001 The Visual Display of Quantitative Information (",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4461,
+                            "endIndex": 4511,
+                            "textRun": {
+                                "content": "https://archive.org/details/visualdisplayofq00tuft",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    },
+                                    "link": {
+                                        "url": "https://archive.org/details/visualdisplayofq00tuft"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4511,
+                            "endIndex": 4513,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.13333334,
+                                                "green": 0.13333334,
+                                                "blue": 0.13333334
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4513,
+                "endIndex": 4514,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4513,
+                            "endIndex": 4514,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.4c18sd6bxrwz": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%0",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%1",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%2",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%3",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%4",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%5",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%6",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%7",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%8",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.kcpmjqwl0fbq": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4LvLHhmmExgywId0czLqeP6H17Rd5ZjbcwOYn1PomWwiFOWvesc7bhtepXcQiTzOyWjd9BACSpFMJXyilA",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "inlineObjects": {
+        "kix.t0kqbfz0cwyt": {
+            "objectId": "kix.t0kqbfz0cwyt",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXfkowmQD9caqQf_WHqEix0K9gf7cdB2kO_o6b-eDev3_WF4Md_eEAb2dzXQn_LGlI5k2-dZBEhm8Ui3Xbs3_hbIcmf1Ch8fM4DkcYTF1bKx-m4-SoZAxml1Gnzphe6Az13Etp77xQy-cggQuUZ2URxewanx?key=03eOctpDiFinLJ_LWe6N9w",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 298,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    }
+                }
+            }
+        }
+    },
+    "documentId": "13ZN5UmDoFGHt9Z9A2IS0cDi1WyZX3rPHUMTPEnJ7COM"
+}

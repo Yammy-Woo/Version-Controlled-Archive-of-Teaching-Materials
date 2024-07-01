@@ -1,0 +1,2315 @@
+{
+    "title": "Choosing Charts",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 29,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 29,
+                            "textRun": {
+                                "content": "How to select a chart type?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.huvluhpnaz5p",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 29,
+                "endIndex": 30,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 29,
+                            "endIndex": 30,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 30,
+                "endIndex": 138,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 30,
+                            "endIndex": 138,
+                            "textRun": {
+                                "content": "As you might expect given the topic, there are some great visualisations of how to choose a visualisation! \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 138,
+                "endIndex": 139,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 138,
+                            "endIndex": 139,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 139,
+                "endIndex": 368,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 139,
+                            "endIndex": 170,
+                            "textRun": {
+                                "content": "CoolInfographics has a list of ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 170,
+                            "endIndex": 186,
+                            "textRun": {
+                                "content": "“datavis” guides",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://coolinfographics.com/dataviz-guides"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 186,
+                            "endIndex": 240,
+                            "textRun": {
+                                "content": " and I’m picking out two of them to look at here: the ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 240,
+                            "endIndex": 253,
+                            "textRun": {
+                                "content": "Chart Chooser",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "headingId": "h.14evjippunbx"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 253,
+                            "endIndex": 319,
+                            "textRun": {
+                                "content": " by Andrew Abela, plus the various implementations of it, and the ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 319,
+                            "endIndex": 341,
+                            "textRun": {
+                                "content": "Graph Selection Matrix",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "headingId": "h.3db9s6dpo1d5"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 341,
+                            "endIndex": 368,
+                            "textRun": {
+                                "content": " from Stephen Few (2012). \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 368,
+                "endIndex": 369,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 368,
+                            "endIndex": 369,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 369,
+                "endIndex": 671,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 369,
+                            "endIndex": 671,
+                            "textRun": {
+                                "content": "The other useful resources when looking for ideas and examples are galleries (often provided by the various data visualisation tools) or indexes of chart types that explain both the typical use of the chart type and often provide links to sample code in various platforms. Three very good options are:\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 671,
+                "endIndex": 793,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 671,
+                            "endIndex": 695,
+                            "textRun": {
+                                "content": "The Chartmaker Directory",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://chartmaker.visualisingdata.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 695,
+                            "endIndex": 793,
+                            "textRun": {
+                                "content": ": based on Kirk (2016) this includes implementations in many different tools for each graph type.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.v9bvvdtbqm0f",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 793,
+                "endIndex": 879,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 793,
+                            "endIndex": 814,
+                            "textRun": {
+                                "content": "The Dataviz Catalogue",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://datavizcatalogue.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 814,
+                            "endIndex": 879,
+                            "textRun": {
+                                "content": ": interactive website with a catalogue of different chart types.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.v9bvvdtbqm0f",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 879,
+                "endIndex": 963,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 879,
+                            "endIndex": 898,
+                            "textRun": {
+                                "content": "The Dataviz Project",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://datavizproject.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 898,
+                            "endIndex": 963,
+                            "textRun": {
+                                "content": ": browsable graphs indexed by family, input, function and shape.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.v9bvvdtbqm0f",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 963,
+                "endIndex": 964,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 963,
+                            "endIndex": 964,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 964,
+                "endIndex": 1141,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 964,
+                            "endIndex": 1141,
+                            "textRun": {
+                                "content": "Remember: you can create effective visualisations using a small set (generally the “classics”) but it’s still interesting and inspiring to see what other options are available.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1141,
+                "endIndex": 1142,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1141,
+                            "endIndex": 1142,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1142,
+                "endIndex": 1160,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1142,
+                            "endIndex": 1160,
+                            "textRun": {
+                                "content": "The Chart Chooser\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.14evjippunbx",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1160,
+                "endIndex": 1162,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1160,
+                            "endIndex": 1161,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.judxggv5tl7s",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1161,
+                            "endIndex": 1162,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1162,
+                "endIndex": 1257,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1162,
+                            "endIndex": 1207,
+                            "textRun": {
+                                "content": "Fig: The Chart Chooser, Anthony Abela (from: ",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1207,
+                            "endIndex": 1255,
+                            "textRun": {
+                                "content": "https://extremepresentation.com/design/7-charts/",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://extremepresentation.com/design/7-charts/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1255,
+                            "endIndex": 1257,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1257,
+                "endIndex": 1258,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1257,
+                            "endIndex": 1258,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1258,
+                "endIndex": 1472,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1258,
+                            "endIndex": 1277,
+                            "textRun": {
+                                "content": "The Chart Chooser (",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1277,
+                            "endIndex": 1280,
+                            "textRun": {
+                                "content": "PDF",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1280,
+                            "endIndex": 1281,
+                            "textRun": {
+                                "content": ")",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1281,
+                            "endIndex": 1472,
+                            "textRun": {
+                                "content": " (above) provides a flow chart that lets you work through the options for your message (hopefully you’ve used the knowledge you’ve learned so far to determine what you would like to show!). \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1472,
+                "endIndex": 1473,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1472,
+                            "endIndex": 1473,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1473,
+                "endIndex": 1778,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1473,
+                            "endIndex": 1507,
+                            "textRun": {
+                                "content": "Patrik Lundblad at Qlik created a ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1507,
+                            "endIndex": 1533,
+                            "textRun": {
+                                "content": "downloadable color version",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://blog.qlik.com/third-pillar-of-mapping-data-to-visualizations-usage"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1533,
+                            "endIndex": 1778,
+                            "textRun": {
+                                "content": " of the Chart Chooser PDF that also has additional pages that dissect each of the chart groups: Comparison, Composition, Distribution and Relationship. This is useful to explore more about the reasons for each chart matching your requirements. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1778,
+                "endIndex": 1779,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1778,
+                            "endIndex": 1779,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1779,
+                "endIndex": 1945,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1779,
+                            "endIndex": 1820,
+                            "textRun": {
+                                "content": "Finally, Juice Analytics have created an ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1820,
+                            "endIndex": 1839,
+                            "textRun": {
+                                "content": "interactive version",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://labs.juiceanalytics.com/chartchooser/index.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1839,
+                            "endIndex": 1945,
+                            "textRun": {
+                                "content": " of the Chart Chooser that lets you click on various options to filter down your possible chart choices. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1945,
+                "endIndex": 1946,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1945,
+                            "endIndex": 1946,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1946,
+                "endIndex": 2040,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1946,
+                            "endIndex": 2040,
+                            "textRun": {
+                                "content": "These are a useful way to start from your question or message and drill down for some ideas. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2040,
+                "endIndex": 2041,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2040,
+                            "endIndex": 2041,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2041,
+                "endIndex": 2043,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2041,
+                            "endIndex": 2042,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2042,
+                            "endIndex": 2043,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.5ublxil29fbl",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2043,
+                "endIndex": 2066,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2043,
+                            "endIndex": 2066,
+                            "textRun": {
+                                "content": "Graph Selection Matrix\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.3db9s6dpo1d5",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2066,
+                "endIndex": 2067,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2066,
+                            "endIndex": 2067,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2067,
+                "endIndex": 2219,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2067,
+                            "endIndex": 2219,
+                            "textRun": {
+                                "content": "If you know the relationship that you’d like to present then Stephen Few links relationships to value-encoding objects (points, lines, bars or boxes). \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2219,
+                "endIndex": 2282,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2219,
+                            "endIndex": 2282,
+                            "textRun": {
+                                "content": "Time series → vertical bars, lines, points, vertical box plots\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2282,
+                "endIndex": 2330,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2282,
+                            "endIndex": 2330,
+                            "textRun": {
+                                "content": "ranking → bars (vertical or horizontal), points\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2330,
+                "endIndex": 2415,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2330,
+                            "endIndex": 2415,
+                            "textRun": {
+                                "content": "part-to-whole → bars (vertical or horizontal), stacked bars (vertical or horizontal)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2415,
+                "endIndex": 2492,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2415,
+                            "endIndex": 2492,
+                            "textRun": {
+                                "content": "deviation → bars (vertical or horizontal), lines (when showing through time)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2492,
+                "endIndex": 2559,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2492,
+                            "endIndex": 2559,
+                            "textRun": {
+                                "content": "single distribution → bars (vertical or horizontal), lines, points\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2559,
+                "endIndex": 2643,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2559,
+                            "endIndex": 2643,
+                            "textRun": {
+                                "content": "multiple distribution → lines, boxes (vertical or horizontal), points (strip plots)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2643,
+                "endIndex": 2686,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2643,
+                            "endIndex": 2686,
+                            "textRun": {
+                                "content": "correlation → points, bars (as table lens)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2686,
+                "endIndex": 2758,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2686,
+                            "endIndex": 2758,
+                            "textRun": {
+                                "content": "geospatial → points (varying size), points/area (varying colour), lines\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2758,
+                "endIndex": 2819,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2758,
+                            "endIndex": 2819,
+                            "textRun": {
+                                "content": "nominal comparison → bars (vertical or horizontal) or points\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.4ar22i7z5hc0",
+                        "textStyle": {
+                            "underline": false
+                        }
+                    }
+                }
+            },
+            {
+                "startIndex": 2819,
+                "endIndex": 2820,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2819,
+                            "endIndex": 2820,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2820,
+                "endIndex": 3030,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2820,
+                            "endIndex": 2860,
+                            "textRun": {
+                                "content": "You can see the Graph Selection Matrix (",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2860,
+                            "endIndex": 2863,
+                            "textRun": {
+                                "content": "PDF",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.google.com/url?q=https://www.perceptualedge.com/images/Effective_Chart_Design.pdf&sa=D&ust=1605525957941000&usg=AOvVaw1POv2XVXkNNOtVmG3db6ou"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2863,
+                            "endIndex": 3030,
+                            "textRun": {
+                                "content": ") from Few (2012) below. This strips the visualisation choices down to the key and classic options without the extra bells and whistles of the galleries and indexes. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3030,
+                "endIndex": 3031,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3030,
+                            "endIndex": 3031,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3031,
+                "endIndex": 3033,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3031,
+                            "endIndex": 3032,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.jawu3jkl1nh5",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 3032,
+                            "endIndex": 3033,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3033,
+                "endIndex": 3206,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3033,
+                            "endIndex": 3140,
+                            "textRun": {
+                                "content": "Fig: Graph Selection Matrix from Stephen Few, mapping Relationship to Value-encoding object (marks) (from: ",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3140,
+                            "endIndex": 3204,
+                            "textRun": {
+                                "content": "https://www.perceptualedge.com/images/Effective_Chart_Design.pdf",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.perceptualedge.com/images/Effective_Chart_Design.pdf"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3204,
+                            "endIndex": 3206,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3206,
+                "endIndex": 3207,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3206,
+                            "endIndex": 3207,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.4ar22i7z5hc0": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%0",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%1",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%2",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%3",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%4",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%5",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%6",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%7",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%8",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.v9bvvdtbqm0f": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%0",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%1",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%2",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%3",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%4",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%5",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "●",
+                        "glyphFormat": "%6",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "○",
+                        "glyphFormat": "%7",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphSymbol": "■",
+                        "glyphFormat": "%8",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4Ls-io8FwWNoUv2SdNQ1FXFQ2XVcq2OJ0du4mP7JCoJnae22SRd2eS2RJcJvomG743i-KxdJ2d9ykgZYiA",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "inlineObjects": {
+        "kix.jawu3jkl1nh5": {
+            "objectId": "kix.jawu3jkl1nh5",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXfeuGp7ZOEEaWmBmyorAOhn4EpoEzTnK7W8stz8q5XXBHiiGqEHYavMW1eELI9r4n541jhZagNPnqpjKdf1DWHbUHTTpIulTzE2bHaF3qBDvVKpivh65kGw_gkdoEOxIdjGWn0egwePJj9Zsiczc54QH89v?key=kvDf8iLIVoegDKtak5f5ow",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 584,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.judxggv5tl7s": {
+            "objectId": "kix.judxggv5tl7s",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXcvnsyNzjk01zmD6Ayog-vrsofYJ58GsjCtg-KgGdXG-SZzIMmw_L829cdHxLsc4Cmoq9tASJbpPB7IdLJp2MbTqR_XurQ77VcqfhsWOvCMJCd2xHVfFYDe53pJNwn1T2NpSyEdirlbS1Yh1gACLC-vv8kJ?key=kvDf8iLIVoegDKtak5f5ow",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 349,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        }
+    },
+    "documentId": "1Vg2x0gb3WtBBcV84U9XvVMnvX_TZXvcxG64Urp8R9rY"
+}

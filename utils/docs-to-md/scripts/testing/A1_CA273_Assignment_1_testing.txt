@@ -1,0 +1,1754 @@
+{
+    "title": "A1 CA273 Assignment 1",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 52,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 52,
+                            "textRun": {
+                                "content": "CA273 Assignment 1: using git & first skill report\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.qplme7hq144q",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 52,
+                "endIndex": 53,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 52,
+                            "endIndex": 53,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 53,
+                "endIndex": 79,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 53,
+                            "endIndex": 60,
+                            "textRun": {
+                                "content": "Marks: ",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 60,
+                            "endIndex": 79,
+                            "textRun": {
+                                "content": "9% of module total\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 79,
+                "endIndex": 108,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 79,
+                            "endIndex": 83,
+                            "textRun": {
+                                "content": "Due:",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 83,
+                            "endIndex": 108,
+                            "textRun": {
+                                "content": " 26th September 2023 6pm\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 108,
+                "endIndex": 244,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 108,
+                            "endIndex": 119,
+                            "textRun": {
+                                "content": "Submission:",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 119,
+                            "endIndex": 120,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 120,
+                            "endIndex": 148,
+                            "textRun": {
+                                "content": "2024-ca273-skills-<username>",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 148,
+                            "endIndex": 244,
+                            "textRun": {
+                                "content": " must be committed to gitlab.computing.dcu.ie before 6pm - this version will be the one marked.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 244,
+                "endIndex": 245,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 244,
+                            "endIndex": 245,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 245,
+                "endIndex": 259,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 245,
+                            "endIndex": 259,
+                            "textRun": {
+                                "content": "Instructions:\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 259,
+                "endIndex": 392,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 259,
+                            "endIndex": 264,
+                            "textRun": {
+                                "content": "fork ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 264,
+                            "endIndex": 276,
+                            "textRun": {
+                                "content": "ca273-skills",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://gitlab.computing.dcu.ie/slittle/ca273-skills"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 276,
+                            "endIndex": 302,
+                            "textRun": {
+                                "content": " repository and rename to ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 302,
+                            "endIndex": 330,
+                            "textRun": {
+                                "content": "2024-ca273-skills-<username>",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 330,
+                            "endIndex": 392,
+                            "textRun": {
+                                "content": " (where <username> is your dcu username without the brackets)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        }
+                    },
+                    "bullet": {
+                        "listId": "kix.qb28siloajfs",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 392,
+                "endIndex": 480,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 392,
+                            "endIndex": 406,
+                            "textRun": {
+                                "content": "create a file ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 406,
+                            "endIndex": 412,
+                            "textRun": {
+                                "content": "git.md",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 412,
+                            "endIndex": 418,
+                            "textRun": {
+                                "content": " from ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 418,
+                            "endIndex": 429,
+                            "textRun": {
+                                "content": "template.md",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 429,
+                            "endIndex": 480,
+                            "textRun": {
+                                "content": " which has instructions about the required content\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        }
+                    },
+                    "bullet": {
+                        "listId": "kix.qb28siloajfs",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 480,
+                "endIndex": 561,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 480,
+                            "endIndex": 485,
+                            "textRun": {
+                                "content": "edit ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 485,
+                            "endIndex": 494,
+                            "textRun": {
+                                "content": "README.md",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 494,
+                            "endIndex": 553,
+                            "textRun": {
+                                "content": " to add your details (e.g, change the name and add link to ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 553,
+                            "endIndex": 559,
+                            "textRun": {
+                                "content": "git.md",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 559,
+                            "endIndex": 561,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        }
+                    },
+                    "bullet": {
+                        "listId": "kix.qb28siloajfs",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 561,
+                "endIndex": 645,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 561,
+                            "endIndex": 618,
+                            "textRun": {
+                                "content": "fill in your first skill report on the topic of git (see ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 618,
+                            "endIndex": 628,
+                            "textRun": {
+                                "content": "example.md",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 628,
+                            "endIndex": 645,
+                            "textRun": {
+                                "content": " for an example)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        }
+                    },
+                    "bullet": {
+                        "listId": "kix.qb28siloajfs",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 645,
+                "endIndex": 762,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 645,
+                            "endIndex": 761,
+                            "textRun": {
+                                "content": "commit and push to gitlab.computing.dcu.ie (with a sensible comment) to gitlab.computing.dcu.ie before 6pm Sep 27th.",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 761,
+                            "endIndex": 762,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.qb28siloajfs",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 762,
+                "endIndex": 763,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 762,
+                            "endIndex": 763,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 763,
+                "endIndex": 903,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 763,
+                            "endIndex": 788,
+                            "textRun": {
+                                "content": "You will continue to use ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 788,
+                            "endIndex": 816,
+                            "textRun": {
+                                "content": "2024-ca273-skills-<username>",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 816,
+                            "endIndex": 903,
+                            "textRun": {
+                                "content": " for your other skill reports to be submitted for assignment 7 at the end of semester.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 903,
+                "endIndex": 904,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 903,
+                            "endIndex": 904,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 904,
+                "endIndex": 905,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 904,
+                            "endIndex": 905,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 905,
+                "endIndex": 934,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 905,
+                            "endIndex": 922,
+                            "textRun": {
+                                "content": "Marking Criteria:",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 922,
+                            "endIndex": 934,
+                            "textRun": {
+                                "content": " (out of 9)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 934,
+                "endIndex": 989,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 934,
+                            "endIndex": 989,
+                            "textRun": {
+                                "content": "Properly forked and renamed the example repository [2]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 989,
+                "endIndex": 1052,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 989,
+                            "endIndex": 1052,
+                            "textRun": {
+                                "content": "Used correct git commands and have sensible commit comment [2]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1052,
+                "endIndex": 1145,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1052,
+                            "endIndex": 1145,
+                            "textRun": {
+                                "content": "2024-ca273-skills-<username> correctly pushed to gitlab.computing.dcu.ie before deadline [2]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1145,
+                "endIndex": 1169,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1145,
+                            "endIndex": 1169,
+                            "textRun": {
+                                "content": "Skill report on git [3]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1169,
+                "endIndex": 1230,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1169,
+                            "endIndex": 1230,
+                            "textRun": {
+                                "content": "Followed directions correctly and completed all sections [1]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1230,
+                "endIndex": 1260,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1230,
+                            "endIndex": 1260,
+                            "textRun": {
+                                "content": "At least 1 “advanced” tip [1]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1260,
+                "endIndex": 1291,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1260,
+                            "endIndex": 1291,
+                            "textRun": {
+                                "content": "Includes a correct example [1]\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.gyk5epi5hdoh",
+                        "nestingLevel": 1,
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1291,
+                "endIndex": 1292,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1291,
+                            "endIndex": 1292,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1292,
+                "endIndex": 1332,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1292,
+                            "endIndex": 1332,
+                            "textRun": {
+                                "content": "Plagiarism and excessive collaboration:\n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1332,
+                "endIndex": 1654,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1332,
+                            "endIndex": 1537,
+                            "textRun": {
+                                "content": "While it’s natural that some of the skills reflection might be similar, I don’t expect that people will have the same three tips or example usage. Each skill report is an individual document based on what ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1537,
+                            "endIndex": 1543,
+                            "textRun": {
+                                "content": "you’ve",
+                                "textStyle": {
+                                    "underline": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1543,
+                            "endIndex": 1579,
+                            "textRun": {
+                                "content": " learned about the technology, what ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1579,
+                            "endIndex": 1582,
+                            "textRun": {
+                                "content": "you",
+                                "textStyle": {
+                                    "underline": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1582,
+                            "endIndex": 1632,
+                            "textRun": {
+                                "content": " think is either interesting or important and how ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1632,
+                            "endIndex": 1635,
+                            "textRun": {
+                                "content": "you",
+                                "textStyle": {
+                                    "underline": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1635,
+                            "endIndex": 1654,
+                            "textRun": {
+                                "content": " rate your skill. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "headingId": "h.qplme7hq144q",
+                    "namedStyleType": "HEADING_2",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.gyk5epi5hdoh": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.qb28siloajfs": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4Lt5v3hnaCcqcy-LOlR7grosa3eW9lOcCb8Jd3SzI7_W144lz111-UzDA1rMVWbq2pcEfYEdnzTasR8jSw",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "documentId": "1gqYHElIGGM5smvv8skTwCfamoh8mDnW7c2x0rXixbK8"
+}

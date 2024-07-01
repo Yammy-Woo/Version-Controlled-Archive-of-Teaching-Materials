@@ -1,0 +1,441 @@
+[
+    {
+        "id": "1qIpDe2-0ox1NeSEPbZaHDZCsegDoO-sd8gOgzUYOa8M",
+        "name": "scratchpad",
+        "file": "scratchpad.md",
+        "path": "utils/"
+    },
+    {
+        "id": "1jEGY9k56deU5zGKg5P01t1Z-IHQF7g8z2perWhl_dAw",
+        "name": "How to use colour",
+        "file": "How_to_use_colour.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-30T20:27:05.330Z"
+    },
+    {
+        "id": "1EkHNJvqjbSFTGvLqRCFKucNnSZn51yWMAlY5iLOVZIg",
+        "name": "08 Data Visualisation Tools: Python Libraries and others",
+        "file": "08_Data_Visualisation_Tools_Python_Libraries_and_others.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-24T12:52:33.833Z"
+    },
+    {
+        "id": "166343FsZylI8grRlzVKIWQG_dsKDL5HoPjfhsOPo_4k",
+        "name": "02 Reference Sheet for Data Types",
+        "file": "02_Reference_Sheet_for_Data_Types.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-21T13:32:42.570Z",
+        "public": {
+            "public/published-materials/": "Week2/02_Reference_Sheet_for_Data_Types.md"
+        }
+    },
+    {
+        "id": "1IdxablVu0k6gEtXTchcTun8Gcf8BJgmwcfcgiHeb1Sw",
+        "name": "04 Spreadsheets",
+        "file": "04_Spreadsheets.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-20T11:34:01.260Z",
+        "public": {
+            "public/published-materials/": "Week4/04_Spreadsheets.md"
+        }
+    },
+    {
+        "id": "1KncALUmhD7FOVGqvI2W-Up5VC777e-o9LB4n6ytyB58",
+        "name": "03 Scripting Exercises",
+        "file": "03_Scripting_Exercises.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-17T15:16:12.943Z",
+        "public": {
+            "public/published-materials/": "Week3/03_Scripting_Exercises.md"
+        }
+    },
+    {
+        "id": "1gqYHElIGGM5smvv8skTwCfamoh8mDnW7c2x0rXixbK8",
+        "name": "A1 CA273 Assignment 1",
+        "file": "A1_CA273_Assignment_1.md",
+        "path": "src/markdown/assignments/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-09T12:34:45.396Z",
+        "public": {
+            "public/published-materials/": "Week1/Assignments/A1_CA273_Assignment_1.md"
+        }
+    },
+    {
+        "id": "1j8-GnMRh0Ko0zSNy5nfbTNuxaoFjjo25IA3fx7hznBk",
+        "name": "Scraping Data from Websites",
+        "file": "Scraping_Data_from_Websites.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-11-21T12:43:08.288Z"
+    },
+    {
+        "id": "1nfoDqwpCnCfXKDyYQ0GozJ7dq5YWXXES9wCcGkcjZxk",
+        "name": "Exercise: Replicate the graph",
+        "file": "Exercise_Replicate_the_graph.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-11-07T11:53:43.650Z"
+    },
+    {
+        "id": "1ziqAvuJX0Pt0qSL2Nou6PhDzVxO2QOX65WqH8GhZ-Hw",
+        "name": "07 Big Data",
+        "file": "07_Big_Data.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-10-24T10:59:46.657Z"
+    },
+    {
+        "id": "1E1pg_ik6gcvFHNvIfDW0qUeMSktqPpULafpXoHcf4sw",
+        "name": "Introduction to Jupyter Notebooks",
+        "file": "Introduction_to_Jupyter_Notebooks.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-10-10T11:41:06.715Z",
+        "public": {
+            "public/published-materials/": "Week1/Others/Introduction_to_Jupyter_Notebooks.md"
+        }
+    },
+    {
+        "id": "1AkF2nErGFJu-PASymKFZydA9HWhghajyiWL3G4tJqg8",
+        "name": "02 Exercise using Open Data",
+        "file": "02_Exercise_using_Open_Data.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-09-21T11:49:32.750Z"
+    },
+    {
+        "id": "1wMIjvOiuumxs9AYttepvbDzdoUs3tBjdFyrlIezXRcc",
+        "name": "A5: Visualisation",
+        "file": "A5_Visualisation.md",
+        "path": "src/markdown/assignments/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-11-14T16:55:30.997Z"
+    },
+    {
+        "id": "1-Svy9moYj78SfyK36ktZCnL1drD1zKqux2eJBjqms9k",
+        "name": "05 Exercise: Cleaning with Spreadsheets",
+        "file": "05_Exercise_Cleaning_with_Spreadsheets.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-06-07T13:41:36.732Z",
+        "public": {
+            "public/published-materials/": "Week5/05_Exercise_Cleaning_with_Spreadsheets.md"
+        }
+    },
+    {
+        "id": "13ZN5UmDoFGHt9Z9A2IS0cDi1WyZX3rPHUMTPEnJ7COM",
+        "name": "08 What makes a \u201cgood\u201d visualisation",
+        "file": "08_What_makes_a_\u201cgood\u201d_visualisation.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-24T14:15:51.212Z"
+    },
+    {
+        "id": "1S06GgaCmPzqv6eZy_XkGK-T21B3s7KZhjsrOnIMt8aA",
+        "name": "02b Files",
+        "file": "02b_Files.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-24T10:44:02.181Z",
+        "public": {
+            "public/published-materials/": "Week2/02b_Files.md"
+        }
+    },
+    {
+        "id": "1Vg2x0gb3WtBBcV84U9XvVMnvX_TZXvcxG64Urp8R9rY",
+        "name": "Choosing Charts",
+        "file": "Choosing_Charts.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-20T11:52:08.786Z"
+    },
+    {
+        "id": "1hUVucM90gA41E4h6cy11F4sHuEHHPmszDV_6nEppUAM",
+        "name": "10 Critique Exercise",
+        "file": "10_Critique_Exercise.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-17T20:14:22.563Z"
+    },
+    {
+        "id": "1dMZUcrmG1q9nxRGXH24ZJ4wpyD8bNKOTKZu2FgMiroc",
+        "name": "Encoding Data",
+        "file": "Encoding_Data.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2024-05-15T10:55:04.017Z"
+    },
+    {
+        "id": "1B32jBiMQH7Scg_BDKBPywGaF671IwHFSPFsTCKhv69Y",
+        "name": "A6 Visualisation Critique Assignment",
+        "file": "A6_Visualisation_Critique_Assignment.md",
+        "path": "src/markdown/assignments/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-11-21T13:45:00.901Z"
+    },
+    {
+        "id": "1GvNPYoOoxwZ6wiDPwa7qM0rw7rL0iWmvULIaeDJTZW8",
+        "name": "A curated selection of charts",
+        "file": "A_curated_selection_of_charts.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-11-02T12:52:05.650Z"
+    },
+    {
+        "id": "1FH-KSh1s2f0scrIxvz8WQ65xexwyWFb2aNlPEFD6-Js",
+        "name": "Exercise: Cleaning with Python",
+        "file": "Exercise_Cleaning_with_Python.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-10-19T14:42:16.400Z",
+        "public": {
+            "public/published-materials/": "Week3/Exercise_Cleaning_with_Python.md"
+        }
+    },
+    {
+        "id": "1sqpwNBLZsc3h91fMIxwtwH86XJZhCYjHti9UOW3j7_w",
+        "name": "05 Exercise: Cleaning with OpenRefine",
+        "file": "05_Exercise_Cleaning_with_OpenRefine.md",
+        "path": "notebooks/exercises/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-10-10T11:32:11.393Z"
+    },
+    {
+        "id": "1TvuqSFdv5qnCOql_RuQ-OqQ0utM5xu9Y4SNlZvyb1L0",
+        "name": "02 Open Data",
+        "file": "02_Open_Data.md",
+        "path": "src/markdown/content/",
+        "mimeType": "application/vnd.google-apps.document",
+        "modifiedTime": "2023-09-21T11:43:16.363Z",
+        "public": {
+            "public/published-materials/": "Week2/02_Open_Data.md"
+        }
+    },
+    {
+        "id": "1IdvYqQuFTA6bhQ6Ia5Qy49MPi8-6At2tGyjqGF8e1Zw",
+        "name": "Resources.csv",
+        "mimeType": "application/vnd.google-apps.spreadsheet",
+        "file": "Resources.csv",
+        "path": "resources/",
+        "modifiedTime": "2024-06-04T09:14:18.923Z"
+    },
+    {
+        "id": "1QzdD6eQ1YZCiUdC65b2fD4PoRiaZXxjg",
+        "name": "NamesTemplate.ipynb",
+        "mimeType": "text/plain",
+        "file": "NamesTemplate.ipynb",
+        "path": "notebooks/",
+        "modifiedTime": "2024-05-24T17:09:29.348Z"
+    },
+    {
+        "id": "1DdQFqxRTOAxFqXFCLcynd5zbSuCxzp6u",
+        "name": "practical-rules-for-using-color-in-charts.pdf",
+        "mimeType": "application/pdf",
+        "file": "practical-rules-for-using-color-in-charts.pdf",
+        "path": "src/markdown/content/",
+        "modifiedTime": "2023-11-14T08:16:06.462Z",
+        "public": {
+            "public/published-materials/": "ractical-rules-for-using-color-in-charts.pdf"
+        }
+    },
+    {
+        "id": "1tbMjygToN0ZFwkRmS6BK7iO_7mR-enrn",
+        "name": "ExploringNames.ipynb",
+        "mimeType": "text/plain",
+        "file": "ExploringNames.ipynb",
+        "path": "notebooks/",
+        "modifiedTime": "2023-10-31T16:42:21.519Z"
+    },
+    {
+        "id": "1bZTapqwceKVinPqlXjXAzmgPcgY1KSzM",
+        "name": "05 Intro to Pandas.ipynb",
+        "mimeType": "application/vnd.google.colaboratory",
+        "file": "05_Intro_to_Pandas.ipynb",
+        "path": "notebooks/",
+        "modifiedTime": "2023-10-20T13:13:50.611Z",
+        "public": {
+            "public/published-materials/": "Week5/05_Intro_to_Pandas.ipynb"
+        }
+    },
+    {
+        "id": "18OggPQYJ9p40Glg5mNuqFs9BvCFv9jVN0UsA4z3RY48",
+        "name": "12 Bringing it all together",
+        "file": "12_Bringing_it_all_together.pptx",
+        "path": "src/slides/12_Bringing_it_all_together/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-20T12:57:56.175Z"
+    },
+    {
+        "id": "1xbfrzfScfGz9dwJmaJXM4DLraegTUR-hu3yfAdrXUfY",
+        "name": "01 CA273 Introduction",
+        "file": "01_CA273_Introduction.pptx",
+        "path": "src/slides/01_CA273_Introduction/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-11T10:02:58.644Z",
+        "public": {
+            "public/published-materials/": "Week1/Slides/01_CA273_Introduction.pptx"
+        }
+    },
+    {
+        "id": "18xJuqmDrQf2JaYL95GkgxRAYvpVcpwYBXl4R1BWlN78",
+        "name": "08 Data visualisation I",
+        "file": "08_Data_visualisation_I.pptx",
+        "path": "src/slides/08_Data_visualisation_I/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-05T15:04:20.414Z"
+    },
+    {
+        "id": "1dR5YR4lQZDVrtOY94fIXhzqv-YUZP1kys5FsnxncG8Y",
+        "name": "08 Data Visualisation II",
+        "file": "08_Data_Visualisation_II.pptx",
+        "path": "src/slides/08_Data_Visualisation_II/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-05T14:45:16.676Z"
+    },
+    {
+        "id": "1EsU5KIpAVQkyJBK5m888CzJi62InkPa3WQj5dIrbWfo",
+        "name": "09 Data Visualisation IIb",
+        "file": "09_Data_Visualisation_IIb.pptx",
+        "path": "src/slides/09_Data_Visualisation_IIb/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-05T14:45:14.445Z"
+    },
+    {
+        "id": "1Vucq_zb52XU9shfj42i2nQp0uWxUvzPyVAFSK6vI-5A",
+        "name": "10 Data Visualisation IIIb",
+        "file": "10_Data_Visualisation_IIIb.pptx",
+        "path": "src/slides/10_Data_Visualisation_IIIb/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-05T14:45:12.890Z"
+    },
+    {
+        "id": "183616esP5QkvjMuYaFvnqerf3m8jyr6e02yZpM3OZOE",
+        "name": "02 Data Sources",
+        "file": "02_Data_Sources.pptx",
+        "path": "src/slides/02_Data_Sources/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-05T14:45:11.295Z",
+        "public": {
+            "public/published-materials/": "Week2/02_Data_Sources.pptx"
+        }
+    },
+    {
+        "id": "12eOTjzuAcJ8zYzlqvoVprlpPNWy4AzqO_md5NUso1do",
+        "name": "02 Files",
+        "file": "02_Files.pptx",
+        "path": "src/slides/02_Files/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-06-05T14:45:09.949Z",
+        "public": {
+            "public/published-materials/": "Week2/02_Files.pptx"
+        }
+    },
+    {
+        "id": "1AxowECccCxVT1ldKXZM5omF6PMxmBCz6NoYaVpfobEI",
+        "name": "02 Data Types",
+        "file": "02_Data_Types.pptx",
+        "path": "src/slides/02_Data_Types/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-05-31T15:56:50.919Z",
+        "public": {
+            "public/published-materials/": "Week2/02_Data_Types.pptx"
+        }
+    },
+    {
+        "id": "1xJVUmzGTlM8DtK36rvXZ8t0uqR5rRJq7GcqdfgeJ8-w",
+        "name": "05 Data Cleaning",
+        "file": "05_Data_Cleaning.pptx",
+        "path": "src/slides/05_Data_Cleaning/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-05-31T15:44:21.138Z"
+    },
+    {
+        "id": "1bR0rU1I3I64imwT87JVNwnSHys8wuczoB3tIYkwVfWE",
+        "name": "10 Data Visualisation IIIa",
+        "file": "10_Data_Visualisation_IIIa.pptx",
+        "path": "src/slides/10_Data_Visualisation_IIIa/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-05-30T19:49:30.570Z"
+    },
+    {
+        "id": "1v1GnGEyxgjSHiKtzFSnan7onpJbJQiKy7O6blEKBJqg",
+        "name": "07 The Internet",
+        "file": "07_The_Internet.pptx",
+        "path": "src/slides/07_The_Internet/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-05-24T14:21:10.534Z"
+    },
+    {
+        "id": "1dhsS6Z50H8TUhd8PJW63n6BSBgrCWHWijFOHSchmrw8",
+        "name": "03 Scripting",
+        "file": "03_Scripting.pptx",
+        "path": "src/slides/03_Scripting/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2024-05-21T13:40:47.060Z"
+    },
+    {
+        "id": "11wBKcXn-9YkoPqX_NTrhCA7zQnZl1_eAOFK5dEO7bT4",
+        "name": "08 Data Visualisation IIb",
+        "file": "08_Data_Visualisation_IIb.pptx",
+        "path": "src/slides/08_Data_Visualisation_IIb/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2023-11-02T12:37:07.269Z"
+    },
+    {
+        "id": "1TydbtV5WjIqanKk2DwnOsoA0_ZlYdzxOWm2t047jkZk",
+        "name": "07 Big Data",
+        "file": "07_Big_Data.pptx",
+        "path": "src/slides/07_Big_Data/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2023-10-24T11:02:17.638Z"
+    },
+    {
+        "id": "1jPMfm8PmnRCl1LsTuIJpCbYQQMbf8qMPivI08Yb-fsQ",
+        "name": "05 PythonDataAnalytics",
+        "file": "05_PythonDataAnalytics.pptx",
+        "path": "src/slides/05_PythonDataAnalytics/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2023-10-12T12:58:55.082Z"
+    },
+    {
+        "id": "12O2qOSZfwbqw2kDME0TFBIpuiyiJwGhn5qxq1epgoIc",
+        "name": "02 File Formats Exercise",
+        "file": "02_File_Formats_Exercise.pptx",
+        "path": "src/slides/02_File_Formats_Exercise/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2023-09-26T16:23:00.879Z",
+        "public": {
+            "public/published-materials/": "Week2/02_File_Formats_Exercise.pptx"
+        }
+    },
+    {
+        "id": "1boStCFjhLL34Lj3r1JfQk-DW5mnDC4nAPEXnIwnoemw",
+        "name": "03 Introduction to OS",
+        "file": "03_Introduction_to_OS.pptx",
+        "path": "src/slides/03_Introduction_to_OS/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2023-09-26T13:54:31.850Z"
+    },
+    {
+        "id": "1TtgJ3YF2KQPHb8reVYdv1Qpato9iOZeWN9f7N4jYv4g",
+        "name": "01 git",
+        "file": "01_git.pptx",
+        "path": "src/slides/01_git/",
+        "mimeType": "application/vnd.google-apps.presentation",
+        "modifiedTime": "2023-09-14T12:48:14.684Z",
+        "public": {
+            "public/published-materials/": "Week1/Slides/01_git.pptx"
+        }
+    },
+    {
+        "id": "1EUPhMPvZHFv9v7sCwI-UvkQa1_j5cLilzyk0sF2P6TY",
+        "name": "README",
+        "file": "README.md",
+        "path": "./"
+    }
+]

@@ -1,0 +1,1858 @@
+{
+    "title": "04 Spreadsheets",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 15,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 15,
+                            "textRun": {
+                                "content": "Spreadsheets \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.9zb2ronlslyr",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 15,
+                "endIndex": 156,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 15,
+                            "endIndex": 52,
+                            "textRun": {
+                                "content": "Spreadsheet basics: Terminology (from",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 52,
+                            "endIndex": 53,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {
+                                    "link": {
+                                        "url": "https://zapier.com/learn/google-sheets/google-sheets-tutorial/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 53,
+                            "endIndex": 115,
+                            "textRun": {
+                                "content": "https://zapier.com/learn/google-sheets/google-sheets-tutorial/",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://zapier.com/learn/google-sheets/google-sheets-tutorial/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 115,
+                            "endIndex": 156,
+                            "textRun": {
+                                "content": "). Make sure you understand these terms.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 156,
+                "endIndex": 211,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 156,
+                            "endIndex": 160,
+                            "textRun": {
+                                "content": "Cell",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 160,
+                            "endIndex": 211,
+                            "textRun": {
+                                "content": ": A single data point or element in a spreadsheet.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 211,
+                "endIndex": 275,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 211,
+                            "endIndex": 217,
+                            "textRun": {
+                                "content": "Column",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 217,
+                            "endIndex": 275,
+                            "textRun": {
+                                "content": ": A vertical set of cells, usually indexed with a letter.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 275,
+                "endIndex": 338,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 275,
+                            "endIndex": 278,
+                            "textRun": {
+                                "content": "Row",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 278,
+                            "endIndex": 338,
+                            "textRun": {
+                                "content": ": A horizontal set of cells, usually indexed with a number.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 338,
+                "endIndex": 407,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 338,
+                            "endIndex": 343,
+                            "textRun": {
+                                "content": "Range",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 343,
+                            "endIndex": 407,
+                            "textRun": {
+                                "content": ": A selection of cells extending across a row, column, or both.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 407,
+                "endIndex": 558,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 407,
+                            "endIndex": 415,
+                            "textRun": {
+                                "content": "Function",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 415,
+                            "endIndex": 558,
+                            "textRun": {
+                                "content": ": A built-in operation from the spreadsheet app, which can be used to calculate cell, row, column, or range values, manipulate data, and more.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 558,
+                "endIndex": 702,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 558,
+                            "endIndex": 565,
+                            "textRun": {
+                                "content": "Formula",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 565,
+                            "endIndex": 702,
+                            "textRun": {
+                                "content": ": The combination of functions, cells, rows, columns, and ranges used to obtain a specific result, starts with =, → Like a mini-program!\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 702,
+                "endIndex": 825,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 702,
+                            "endIndex": 719,
+                            "textRun": {
+                                "content": "Worksheet (Sheet)",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 719,
+                            "endIndex": 825,
+                            "textRun": {
+                                "content": ": The named sets of rows and columns making up your spreadsheet; one spreadsheet can have multiple sheets\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 825,
+                "endIndex": 885,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 825,
+                            "endIndex": 836,
+                            "textRun": {
+                                "content": "Spreadsheet",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 836,
+                            "endIndex": 885,
+                            "textRun": {
+                                "content": ": The entire document containing your worksheets\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.d6rnyzf8sdd3",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 885,
+                "endIndex": 915,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 885,
+                            "endIndex": 914,
+                            "textRun": {
+                                "content": "Some references to learn more",
+                                "textStyle": {
+                                    "bold": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {}
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 13,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 914,
+                            "endIndex": 915,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.qy90fbqhjkci",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spaceAbove": {
+                            "magnitude": 14,
+                            "unit": "PT"
+                        },
+                        "keepLinesTogether": false,
+                        "keepWithNext": false,
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 915,
+                "endIndex": 1071,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 915,
+                            "endIndex": 1070,
+                            "textRun": {
+                                "content": "You should either do the datacamp assignments or the exercises in this first chapter (Data smart book). We’ll use spreadsheets when we start data cleaning.",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1070,
+                            "endIndex": 1071,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1071,
+                "endIndex": 1350,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1071,
+                            "endIndex": 1166,
+                            "textRun": {
+                                "content": "Chapter 1: \"Everything You Ever Needed to Know about Spreadsheets but Were Too Afraid to Ask\": ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1166,
+                            "endIndex": 1260,
+                            "textRun": {
+                                "content": "\"Data smart: using data science to transform information into insight\", John W. Foreman (2014)",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1260,
+                            "endIndex": 1261,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {
+                                    "link": {
+                                        "url": "https://capitadiscovery.co.uk/dcu/items/dda-17/EBC1527439"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1261,
+                            "endIndex": 1348,
+                            "textRun": {
+                                "content": "https://dcu.primo.exlibrisgroup.com/permalink/353DCU_INST/jrp0g3/alma991005357426907206",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    },
+                                    "link": {
+                                        "url": "https://dcu.primo.exlibrisgroup.com/permalink/353DCU_INST/jrp0g3/alma991005357426907206"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1348,
+                            "endIndex": 1350,
+                            "textRun": {
+                                "content": " \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1350,
+                "endIndex": 1422,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1350,
+                            "endIndex": 1416,
+                            "textRun": {
+                                "content": "You can get the Concessions.xslx spreadsheet used in this chapter ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1416,
+                            "endIndex": 1420,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://gitlab.computing.dcu.ie/slittle/2021-ca273-content/blob/master/examples/formats/Concessions.xlsx"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1420,
+                            "endIndex": 1421,
+                            "textRun": {
+                                "content": ".",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1421,
+                            "endIndex": 1422,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1422,
+                "endIndex": 1499,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1422,
+                            "endIndex": 1497,
+                            "textRun": {
+                                "content": "“Excel 2013 for Scientists” (Part 1 + Exercises), Gerard Verschuuren (2014)",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1497,
+                            "endIndex": 1498,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {
+                                    "link": {
+                                        "url": "https://capitadiscovery.co.uk/dcu/items/dda-17/EBC1652816"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1498,
+                            "endIndex": 1499,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceAbove": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1499,
+                "endIndex": 1588,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1499,
+                            "endIndex": 1586,
+                            "textRun": {
+                                "content": "https://dcu.primo.exlibrisgroup.com/permalink/353DCU_INST/jrp0g3/alma991005460440507206",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    },
+                                    "link": {
+                                        "url": "https://dcu.primo.exlibrisgroup.com/permalink/353DCU_INST/jrp0g3/alma991005460440507206"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1586,
+                            "endIndex": 1587,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1587,
+                            "endIndex": 1588,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "fontSize": {
+                                        "magnitude": 10,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceAbove": {
+                            "unit": "PT"
+                        },
+                        "spaceBelow": {
+                            "magnitude": 12,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1588,
+                "endIndex": 1627,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1588,
+                            "endIndex": 1627,
+                            "textRun": {
+                                "content": "Exercise: Complete the following steps\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.x1hvn6jssjus",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1627,
+                "endIndex": 1628,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1627,
+                            "endIndex": 1628,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1628,
+                "endIndex": 1655,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1628,
+                            "endIndex": 1637,
+                            "textRun": {
+                                "content": "Download ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1637,
+                            "endIndex": 1652,
+                            "textRun": {
+                                "content": "DataSampler.csv",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://raw.githubusercontent.com/suzannelittle/ca682i/master/data/sampler/DataSampler.csv"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1652,
+                            "endIndex": 1655,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.xqn20ec383zd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1655,
+                "endIndex": 1769,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1655,
+                            "endIndex": 1769,
+                            "textRun": {
+                                "content": "Open the file in Notepad or a similar programme and look at the CSV format. What is different about the 8th line?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.xqn20ec383zd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1769,
+                "endIndex": 1858,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1769,
+                            "endIndex": 1858,
+                            "textRun": {
+                                "content": "Open the file in a spreadsheet programme (Excel or Google Sheets) and explore the data. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.xqn20ec383zd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1858,
+                "endIndex": 1989,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1858,
+                            "endIndex": 1989,
+                            "textRun": {
+                                "content": "What are the types of the data in each column? Refer to your notes from the earlier work on data types for some terms you can use.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.xqn20ec383zd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 1989,
+                "endIndex": 2159,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1989,
+                            "endIndex": 2159,
+                            "textRun": {
+                                "content": "Use the spreadsheet functions to calculate values like mean, standard deviation for the numerical columns. For which columns do these statistical descriptors make sense?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.xqn20ec383zd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 2159,
+                "endIndex": 2342,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2159,
+                            "endIndex": 2342,
+                            "textRun": {
+                                "content": "[Advanced] Try creating histograms for columns C & D (Process is something like: select all values in the column then Insert → Statistics Chart → Histogram). Can you see differences?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.xqn20ec383zd",
+                        "textStyle": {}
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.d6rnyzf8sdd3": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "GLYPH_TYPE_UNSPECIFIED",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.xqn20ec383zd": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4LsQkrdG-vY1WIM3YhvkN0VZTXYJRlxJBARzR2A9e0BKIksRElU_bn6UfDnWVWDrpK5dmW9v2HpMoGs01w",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "documentId": "1IdxablVu0k6gEtXTchcTun8Gcf8BJgmwcfcgiHeb1Sw"
+}

@@ -1,0 +1,4008 @@
+{
+    "title": "Introduction to Jupyter Notebooks",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 35,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 35,
+                            "textRun": {
+                                "content": "Introduction to Jupyter Notebooks\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.y26bwnrg7bsd",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 35,
+                "endIndex": 73,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 35,
+                            "endIndex": 73,
+                            "textRun": {
+                                "content": "Suzanne Little, suzanne.little@dcu.ie\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 73,
+                "endIndex": 74,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 73,
+                            "endIndex": 74,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 74,
+                "endIndex": 270,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 74,
+                            "endIndex": 270,
+                            "textRun": {
+                                "content": "You may have seen Jupyter Notebooks, eg: hosted on Google Colab, in previous courses. Here we are going to have a brief introduction to how they can be used to document a data management process.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 270,
+                "endIndex": 271,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 270,
+                            "endIndex": 271,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 271,
+                "endIndex": 551,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 271,
+                            "endIndex": 272,
+                            "textRun": {
+                                "content": "“",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 272,
+                            "endIndex": 299,
+                            "textRun": {
+                                "content": "The Jupyter Notebook is an ",
+                                "textStyle": {
+                                    "backgroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.9882353,
+                                                "green": 0.9882353,
+                                                "blue": 0.9882353
+                                            }
+                                        }
+                                    },
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.2509804,
+                                                "green": 0.2509804,
+                                                "blue": 0.2509804
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 12,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 299,
+                            "endIndex": 332,
+                            "textRun": {
+                                "content": "interactive computing environment",
+                                "textStyle": {
+                                    "bold": true,
+                                    "backgroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.9882353,
+                                                "green": 0.9882353,
+                                                "blue": 0.9882353
+                                            }
+                                        }
+                                    },
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.2509804,
+                                                "green": 0.2509804,
+                                                "blue": 0.2509804
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 12,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 332,
+                            "endIndex": 483,
+                            "textRun": {
+                                "content": " that enables users to author notebook documents that include: - Live code - Interactive widgets - Plots - Narrative text - Equations - Images - Video.",
+                                "textStyle": {
+                                    "backgroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.9882353,
+                                                "green": 0.9882353,
+                                                "blue": 0.9882353
+                                            }
+                                        }
+                                    },
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.2509804,
+                                                "green": 0.2509804,
+                                                "blue": 0.2509804
+                                            }
+                                        }
+                                    },
+                                    "fontSize": {
+                                        "magnitude": 12,
+                                        "unit": "PT"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 483,
+                            "endIndex": 486,
+                            "textRun": {
+                                "content": "” (",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 486,
+                            "endIndex": 549,
+                            "textRun": {
+                                "content": "https://jupyter-notebook.readthedocs.io/en/stable/notebook.html",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/notebook.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 549,
+                            "endIndex": 551,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 551,
+                "endIndex": 552,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 551,
+                            "endIndex": 552,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 552,
+                "endIndex": 715,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 552,
+                            "endIndex": 715,
+                            "textRun": {
+                                "content": "Note: Jupyter was previously called iPython and the backend for running python notebooks is still called this so be aware that older tutorials may use this name. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 715,
+                "endIndex": 716,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 715,
+                            "endIndex": 716,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 716,
+                "endIndex": 1137,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 716,
+                            "endIndex": 774,
+                            "textRun": {
+                                "content": "To refresh your memory on how notebooks operate, read the ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 774,
+                            "endIndex": 786,
+                            "textRun": {
+                                "content": "introduction",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#introduction"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 786,
+                            "endIndex": 796,
+                            "textRun": {
+                                "content": " from the ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 796,
+                            "endIndex": 826,
+                            "textRun": {
+                                "content": "official Juypter documentation",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/index.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 826,
+                            "endIndex": 904,
+                            "textRun": {
+                                "content": ". If you are unfamiliar with notebooks then complete the tutorial provided at ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 904,
+                            "endIndex": 916,
+                            "textRun": {
+                                "content": "datacamp.com",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.datacamp.com/community/tutorials/tutorial-jupyter-notebook"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 916,
+                            "endIndex": 1047,
+                            "textRun": {
+                                "content": " (there are many other good ones). You can install the notebook system on your personal computer but you can also use them through ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1047,
+                            "endIndex": 1059,
+                            "textRun": {
+                                "content": "Google Colab",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://colab.research.google.com/notebooks/intro.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1059,
+                            "endIndex": 1137,
+                            "textRun": {
+                                "content": " which we will be using to show example notebooks throughout this programme. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1137,
+                "endIndex": 1138,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1137,
+                            "endIndex": 1138,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1138,
+                "endIndex": 1220,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1138,
+                            "endIndex": 1176,
+                            "textRun": {
+                                "content": "Video: Introduction to Google Colab - ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1176,
+                            "endIndex": 1219,
+                            "textRun": {
+                                "content": "https://www.youtube.com/watch?v=inN8seMm7UI",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.youtube.com/watch?v=inN8seMm7UI"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1219,
+                            "endIndex": 1220,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1220,
+                "endIndex": 1221,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1220,
+                            "endIndex": 1221,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1221,
+                "endIndex": 1223,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1221,
+                            "endIndex": 1222,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.pf55kv1rjqz6",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1222,
+                            "endIndex": 1223,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1223,
+                "endIndex": 1350,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1223,
+                            "endIndex": 1284,
+                            "textRun": {
+                                "content": "Fig: Main components in the Jupyter notebook interface (From ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1284,
+                            "endIndex": 1347,
+                            "textRun": {
+                                "content": "https://jupyter-notebook.readthedocs.io/en/stable/notebook.html",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/notebook.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1347,
+                            "endIndex": 1350,
+                            "textRun": {
+                                "content": ") \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1350,
+                "endIndex": 1351,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1350,
+                            "endIndex": 1351,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1351,
+                "endIndex": 1514,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1351,
+                            "endIndex": 1442,
+                            "textRun": {
+                                "content": "To really get the most from Jupyter notebooks you can also learn to use “magic” features - ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1442,
+                            "endIndex": 1511,
+                            "textRun": {
+                                "content": "https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1511,
+                            "endIndex": 1514,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1514,
+                "endIndex": 1515,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1514,
+                            "endIndex": 1515,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1515,
+                "endIndex": 1516,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1515,
+                            "endIndex": 1516,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1516,
+                "endIndex": 1518,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1516,
+                            "endIndex": 1517,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1517,
+                            "endIndex": 1518,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.okxldb1p5t69",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1518,
+                "endIndex": 1559,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1518,
+                            "endIndex": 1559,
+                            "textRun": {
+                                "content": "Using notebooks for data-driven projects\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.3yjsui56hle7",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1559,
+                "endIndex": 1560,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1559,
+                            "endIndex": 1560,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1560,
+                "endIndex": 1924,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1560,
+                            "endIndex": 1924,
+                            "textRun": {
+                                "content": "Notebooks are especially useful for data-driven projects such as the data management, data analytics, machine learning or artificial intelligence work that is intended to be supported by the data management and visualisation programme. They provide a reproducible, documented, platform-neutral record of the data analytics process from gathering to presentation. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1924,
+                "endIndex": 1925,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1924,
+                            "endIndex": 1925,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1925,
+                "endIndex": 2093,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1925,
+                            "endIndex": 2005,
+                            "textRun": {
+                                "content": "Example of a data-driven journalism article written in a notebook (long read) - ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2005,
+                            "endIndex": 2092,
+                            "textRun": {
+                                "content": "https://nbviewer.jupyter.org/github/brianckeegan/Bechdel/blob/master/Bechdel_test.ipynb",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://nbviewer.jupyter.org/github/brianckeegan/Bechdel/blob/master/Bechdel_test.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2092,
+                            "endIndex": 2093,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2093,
+                "endIndex": 2094,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2093,
+                            "endIndex": 2094,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2094,
+                "endIndex": 2193,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2094,
+                            "endIndex": 2193,
+                            "textRun": {
+                                "content": "Key features and functionality of notebooks that are relevant to the data analytics workflow are: \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2193,
+                "endIndex": 2234,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2193,
+                            "endIndex": 2218,
+                            "textRun": {
+                                "content": "Document your work using ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2218,
+                            "endIndex": 2232,
+                            "textRun": {
+                                "content": "markdown cells",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.datacamp.com/community/tutorials/markdown-in-jupyter-notebook"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2232,
+                            "endIndex": 2234,
+                            "textRun": {
+                                "content": ".\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 2234,
+                "endIndex": 2598,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2234,
+                            "endIndex": 2598,
+                            "textRun": {
+                                "content": "Just like putting comments in code, you should also document your data analytics processes. Jupyter cells can be used for text in the simple markdown format to include headings, text, lists, maths, hyperlinks, tables and images. For example, you could have a text cell with information and linking to the source and metadata for a dataset that you are importing. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2598,
+                "endIndex": 2599,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2598,
+                            "endIndex": 2599,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2599,
+                "endIndex": 2637,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2599,
+                            "endIndex": 2637,
+                            "textRun": {
+                                "content": "Display graphs embedded in your work.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 2637,
+                "endIndex": 2811,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2637,
+                            "endIndex": 2781,
+                            "textRun": {
+                                "content": "When you create exploratory or explanatory visualisations, jupyter allows you to display the resulting graph directly in the notebook. See some ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2781,
+                            "endIndex": 2789,
+                            "textRun": {
+                                "content": "examples",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://colab.research.google.com/notebooks/charts.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2789,
+                            "endIndex": 2811,
+                            "textRun": {
+                                "content": " using Google Colab. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2811,
+                "endIndex": 2813,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2811,
+                            "endIndex": 2812,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.aq1rhyx9gf4d",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2812,
+                            "endIndex": 2813,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2813,
+                "endIndex": 2896,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2813,
+                            "endIndex": 2890,
+                            "textRun": {
+                                "content": "Fig: Example showing an embedded line plot in a Google Colab notebook (from: ",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2890,
+                            "endIndex": 2894,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://colab.research.google.com/notebooks/charts.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2894,
+                            "endIndex": 2896,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2896,
+                "endIndex": 2897,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2896,
+                            "endIndex": 2897,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2897,
+                "endIndex": 2973,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2897,
+                            "endIndex": 2903,
+                            "textRun": {
+                                "content": "Embed ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2903,
+                            "endIndex": 2924,
+                            "textRun": {
+                                "content": "mathematical function",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html#LaTeX-equations"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2924,
+                            "endIndex": 2973,
+                            "textRun": {
+                                "content": " descriptions using MathJax (a subset of LaTeX).\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 2973,
+                "endIndex": 3240,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2973,
+                            "endIndex": 3224,
+                            "textRun": {
+                                "content": "If you are working with mathematics for machine learning then documenting your functions is important. Using maths options in markdown you can include all sorts of mathematics directly in your text cells. Some more complicated examples can be seen in ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 3224,
+                            "endIndex": 3237,
+                            "textRun": {
+                                "content": "this notebook",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Typesetting%20Equations.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3237,
+                            "endIndex": 3240,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3240,
+                "endIndex": 3242,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3240,
+                            "endIndex": 3241,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.inhsis76rt7",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3241,
+                            "endIndex": 3242,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3242,
+                "endIndex": 3326,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3242,
+                            "endIndex": 3320,
+                            "textRun": {
+                                "content": "Fig: Example of using MathJax to embed functions in a Jupyter notebook (from: ",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3320,
+                            "endIndex": 3324,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html#LaTeX-equations"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3324,
+                            "endIndex": 3326,
+                            "textRun": {
+                                "content": ")\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3326,
+                "endIndex": 3327,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3326,
+                            "endIndex": 3327,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3327,
+                "endIndex": 3386,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3327,
+                            "endIndex": 3331,
+                            "textRun": {
+                                "content": "Use ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 3331,
+                            "endIndex": 3343,
+                            "textRun": {
+                                "content": "Google Colab",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://colab.research.google.com/notebooks/intro.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3343,
+                            "endIndex": 3386,
+                            "textRun": {
+                                "content": " (interactive, shared, online, backed up).\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3386,
+                "endIndex": 3678,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3386,
+                            "endIndex": 3678,
+                            "textRun": {
+                                "content": "The ability to work on notebooks using Google Colab means that you don’t need to install anything on your local computer and can work on your notebooks from almost any device. This is also great for collaboration as you can share notebooks in the same way as other documents on Google Drive.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3678,
+                "endIndex": 3679,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3678,
+                            "endIndex": 3679,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3679,
+                "endIndex": 3748,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3679,
+                            "endIndex": 3683,
+                            "textRun": {
+                                "content": "Use ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 3683,
+                            "endIndex": 3689,
+                            "textRun": {
+                                "content": "Github",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://github.com/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 3689,
+                            "endIndex": 3748,
+                            "textRun": {
+                                "content": " (displays notebook but not interactive, version control).\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 3748,
+                "endIndex": 4350,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3748,
+                            "endIndex": 4046,
+                            "textRun": {
+                                "content": "For larger or longer term projects with more team members and different data to be managed then using a source code version management system like Git on Github provides extra functionality. Notebooks are json format stored as .ipynb files. Therefore version control can be applied but Github will ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4046,
+                            "endIndex": 4066,
+                            "textRun": {
+                                "content": "render the notebooks",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://help.github.com/en/github/managing-files-in-a-repository/working-with-jupyter-notebook-files-on-github"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4066,
+                            "endIndex": 4297,
+                            "textRun": {
+                                "content": " for static display in the browser when viewed on Github. You can’t run this notebook and interactive features won’t work but it is useful to be able to view the outputs. Local installations like Gitlab will also do this. See also ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4297,
+                            "endIndex": 4305,
+                            "textRun": {
+                                "content": "nbviewer",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://nbviewer.jupyter.org/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4305,
+                            "endIndex": 4350,
+                            "textRun": {
+                                "content": " for sharing and displaying your notebooks. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4350,
+                "endIndex": 4351,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4350,
+                            "endIndex": 4351,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4351,
+                "endIndex": 4424,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4351,
+                            "endIndex": 4363,
+                            "textRun": {
+                                "content": "You can use ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4363,
+                            "endIndex": 4370,
+                            "textRun": {
+                                "content": "widgets",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://jupyter.org/widgets"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4370,
+                            "endIndex": 4424,
+                            "textRun": {
+                                "content": " to turn your notebook into an interactive dashboard.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 4424,
+                "endIndex": 4510,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4424,
+                            "endIndex": 4510,
+                            "textRun": {
+                                "content": "Widgets will allow you to integrate user interface components or extra functionality.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4510,
+                "endIndex": 4590,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4510,
+                            "endIndex": 4522,
+                            "textRun": {
+                                "content": "Also see an ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4522,
+                            "endIndex": 4550,
+                            "textRun": {
+                                "content": "example interactive notebook",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://nbviewer.jupyter.org/github/bokeh/bokeh-notebooks/blob/master/tutorial/06%20-%20Linking%20and%20Interactions.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4550,
+                            "endIndex": 4590,
+                            "textRun": {
+                                "content": " using the Bokeh visualisation library.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4590,
+                "endIndex": 4591,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4590,
+                            "endIndex": 4591,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4591,
+                "endIndex": 4645,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4591,
+                            "endIndex": 4645,
+                            "textRun": {
+                                "content": "You can export notebooks as code, pdf, html and more.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 4645,
+                "endIndex": 4838,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4645,
+                            "endIndex": 4688,
+                            "textRun": {
+                                "content": "Either from the notebook menu or using the ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4688,
+                            "endIndex": 4697,
+                            "textRun": {
+                                "content": "nbconvert",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://nbconvert.readthedocs.io/en/latest/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4697,
+                            "endIndex": 4838,
+                            "textRun": {
+                                "content": " tool. nbconvert will convert your notebook (the .ipynb file) into various formats including HTML, PDF, executable code, LaTeX and markdown.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4838,
+                "endIndex": 4839,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4838,
+                            "endIndex": 4839,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4839,
+                "endIndex": 4912,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4839,
+                            "endIndex": 4847,
+                            "textRun": {
+                                "content": "You can ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4847,
+                            "endIndex": 4868,
+                            "textRun": {
+                                "content": "convert your notebook",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://nbconvert.readthedocs.io/en/latest/usage.html#reveal-js-html-slideshow"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4868,
+                            "endIndex": 4912,
+                            "textRun": {
+                                "content": " to display as slides to present your work.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.bdbi3ascvtmd",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 4912,
+                "endIndex": 5127,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4912,
+                            "endIndex": 5127,
+                            "textRun": {
+                                "content": "Not only will nbconvert generate static versions of your notebook but if you are running this on your local computer then you can use Reveal.js and a local server to make a dynamic presentation from your notebook! \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5127,
+                "endIndex": 5129,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5127,
+                            "endIndex": 5129,
+                            "textRun": {
+                                "content": " \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5129,
+                "endIndex": 5390,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5129,
+                            "endIndex": 5390,
+                            "textRun": {
+                                "content": "Consider using two types of notebooks: one is a traditional lab-style notebook with your workings, reasoning, plans and experiments (the “exploratory” notebook). The second is a “deliverable” for communicating your results clearly (the “explanatory” notebook).\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5390,
+                "endIndex": 5391,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5390,
+                            "endIndex": 5391,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5391,
+                "endIndex": 5459,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5391,
+                            "endIndex": 5459,
+                            "textRun": {
+                                "content": "Which feature of Jupyter notebooks do you think is the most useful?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5459,
+                "endIndex": 5460,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5459,
+                            "endIndex": 5460,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5460,
+                "endIndex": 5487,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5460,
+                            "endIndex": 5487,
+                            "textRun": {
+                                "content": "Exercise: Using a Notebook\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.nlskaqrwygc",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5487,
+                "endIndex": 5599,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5487,
+                            "endIndex": 5599,
+                            "textRun": {
+                                "content": "Using a general scripting language like Python or R to read and format your data is often a convenient method. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5599,
+                "endIndex": 5600,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5599,
+                            "endIndex": 5600,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5600,
+                "endIndex": 5819,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5600,
+                            "endIndex": 5819,
+                            "textRun": {
+                                "content": "For structured datasets, these are often stored as data frames (Pandas library in Python and data.frame in R). In this notebook, we read data in various formats into a Pandas dataframe and explore some simple methods. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5819,
+                "endIndex": 5820,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5819,
+                            "endIndex": 5820,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5820,
+                "endIndex": 5848,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5820,
+                            "endIndex": 5848,
+                            "textRun": {
+                                "content": "The aim of this task is to:\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5848,
+                "endIndex": 5849,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5848,
+                            "endIndex": 5849,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5849,
+                "endIndex": 5904,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5849,
+                            "endIndex": 5904,
+                            "textRun": {
+                                "content": "Learn how to open and run a Jupyter notebook in Colab.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.ytr52wn9vet2",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 5904,
+                "endIndex": 5963,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5904,
+                            "endIndex": 5963,
+                            "textRun": {
+                                "content": "Learn how to edit and write simple markdown documentation.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.ytr52wn9vet2",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 5963,
+                "endIndex": 6058,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5963,
+                            "endIndex": 6058,
+                            "textRun": {
+                                "content": "Learn how to read simple data in one of the three common file formats into a pandas dataframe.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.ytr52wn9vet2",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 6058,
+                "endIndex": 6115,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6058,
+                            "endIndex": 6115,
+                            "textRun": {
+                                "content": "Run simple checks that the data has been read correctly.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.ytr52wn9vet2",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 6115,
+                "endIndex": 6116,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6115,
+                            "endIndex": 6116,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6116,
+                "endIndex": 6398,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6116,
+                            "endIndex": 6169,
+                            "textRun": {
+                                "content": "You can access the Google Colab for this exercise at ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6169,
+                            "endIndex": 6270,
+                            "textRun": {
+                                "content": "https://github.com/suzannelittle/ca682i/blob/master/notebooks/2_1_6_Reading_and_formatting_data.ipynb",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://github.com/suzannelittle/ca682i/blob/master/notebooks/2_1_6_Reading_and_formatting_data.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6270,
+                            "endIndex": 6398,
+                            "textRun": {
+                                "content": ". You can open the notebook in Colab by clicking on the button and then save a copy to your own account to work on the exercise\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6398,
+                "endIndex": 6399,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6398,
+                            "endIndex": 6399,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6399,
+                "endIndex": 6401,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6399,
+                            "endIndex": 6400,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.8b95js7tkx4w",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6400,
+                            "endIndex": 6401,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6401,
+                "endIndex": 6402,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6401,
+                            "endIndex": 6402,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6402,
+                "endIndex": 6404,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6402,
+                            "endIndex": 6403,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6403,
+                            "endIndex": 6404,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.k33izzts0f8z",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6404,
+                "endIndex": 6470,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6404,
+                            "endIndex": 6470,
+                            "textRun": {
+                                "content": "Learn more about reading and exploring data in Jupyter notebooks \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.h8uqturhr3wy",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6470,
+                "endIndex": 6471,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6470,
+                            "endIndex": 6471,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6471,
+                "endIndex": 6995,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6471,
+                            "endIndex": 6571,
+                            "textRun": {
+                                "content": "If you would like to try more exercises reading and exploring data in notebooks then take a look at ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6571,
+                            "endIndex": 6606,
+                            "textRun": {
+                                "content": "Github: guipsamora/pandas_exercises",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://github.com/guipsamora/pandas_exercises/blob/master/01_Getting_%26_Knowing_Your_Data/Occupation/Exercises.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6606,
+                            "endIndex": 6649,
+                            "textRun": {
+                                "content": ". You can access a copy of the notebook on ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6649,
+                            "endIndex": 6659,
+                            "textRun": {
+                                "content": "Colab here",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://colab.research.google.com/drive/1iMQRnfFN38WyIvLYhQMdrSUUlhxO5q61"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6659,
+                            "endIndex": 6660,
+                            "textRun": {
+                                "content": " ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6660,
+                            "endIndex": 6862,
+                            "textRun": {
+                                "content": "with questions to try or you will need to download the .ipynb file and run it locally or upload the file to your Google Drive account to open it in Colab. The solutions to the exercises can be found at ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6862,
+                            "endIndex": 6993,
+                            "textRun": {
+                                "content": "https://github.com/guipsamora/pandas_exercises/blob/master/01_Getting_%26_Knowing_Your_Data/Occupation/Exercise_with_Solution.ipynb",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://github.com/guipsamora/pandas_exercises/blob/master/01_Getting_%26_Knowing_Your_Data/Occupation/Exercise_with_Solution.ipynb"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6993,
+                            "endIndex": 6995,
+                            "textRun": {
+                                "content": ".\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6995,
+                "endIndex": 6996,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6995,
+                            "endIndex": 6996,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6996,
+                "endIndex": 6997,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6996,
+                            "endIndex": 6997,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6997,
+                "endIndex": 6998,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6997,
+                            "endIndex": 6998,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6998,
+                "endIndex": 6999,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6998,
+                            "endIndex": 6999,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6999,
+                "endIndex": 7000,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6999,
+                            "endIndex": 7000,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.bdbi3ascvtmd": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.ytr52wn9vet2": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4LtuRH0G4FCDcOynsQnES20swqoUPGLqenguW16oMoX4znxttrXXeekUKpP07sHlAkO8X-Oj-qLFBdqJWQ",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "inlineObjects": {
+        "kix.8b95js7tkx4w": {
+            "objectId": "kix.8b95js7tkx4w",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXfxLW7SQ1aZUADrOsHxpNKyTwZE9wktcJ5UXsTtSXTWS-GBTnpcX9Ii_LZHNVJR4RTz4Ue40GZOMES3uaV-Yv4YmulN1tbmMg2yJtRAA0rPCtaAJt8Wb1E_fNgPk_bNq8khue3-yx5_TBWmBZ7UE0zDMUNq?key=Yg32xZ8elqxO31FpIdNpxw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 15,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 87.75,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.aq1rhyx9gf4d": {
+            "objectId": "kix.aq1rhyx9gf4d",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXdkPV_1Uf5_A2RRdbxl2bt983wiJg5eMaapr8F9XEtyh73hJYvKTnsT3ntL4aQiWiEKLSlCTegVrUOO6vGmfDo_eBRdd1AVetKBgDgoolgYnlctxutaJOiNJ00qBrMQfyRucc8xhmqUglLG9ZNRZ7a6tTfi?key=Yg32xZ8elqxO31FpIdNpxw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 335.3578767123288,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 264.375,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.inhsis76rt7": {
+            "objectId": "kix.inhsis76rt7",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXfX4B6uy8SDs2z2ugB04hrqYbD4yNg7HHElsf3SZkPTiooSiWrlbQ3D-ETPXvJzEv_6EQp6Yo-CLcAZ9a5W2VdXXrTaiWH54M3uvSjrNv0hd9Q7lhVNdVjtdKR52A71sGdPDLXCh3pAajHSfPr0B5BvkQgu?key=Yg32xZ8elqxO31FpIdNpxw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 202.5,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 354.375,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.pf55kv1rjqz6": {
+            "objectId": "kix.pf55kv1rjqz6",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXfkKuLnVQf37iB3UnaUzxWVCCfcaL5-xjeToRyInL2WiTgMFnKNbfH0EAYoPNGVpWoB1-JPiPuoPSjApUxeDIFSA4uVJwUvj8yWG3rxhihtUE-A93o_3A5yZbni6lLHPZzNryXmKOHqHq_yblxVqeOHILw?key=Yg32xZ8elqxO31FpIdNpxw",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 156,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        }
+    },
+    "documentId": "1E1pg_ik6gcvFHNvIfDW0qUeMSktqPpULafpXoHcf4sw"
+}

@@ -1,0 +1,1540 @@
+{
+    "title": "Exercise: Replicate the graph",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 37,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 37,
+                            "textRun": {
+                                "content": "Exercise: replicate a visualisation\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.tzaz3qo9z038",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 37,
+                "endIndex": 38,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 37,
+                            "endIndex": 38,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 38,
+                "endIndex": 356,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 38,
+                            "endIndex": 81,
+                            "textRun": {
+                                "content": "Given the following visualisations, choose ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 81,
+                            "endIndex": 84,
+                            "textRun": {
+                                "content": "one",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 84,
+                            "endIndex": 356,
+                            "textRun": {
+                                "content": " and replicate it as exactly as you can paying attention to the details (colour, font, size, position, etc.). These graphs intentionally use some techniques that you might not have seen and you’ll need to read documentation and search to get some of the details to match.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 356,
+                "endIndex": 357,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 356,
+                            "endIndex": 357,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 357,
+                "endIndex": 496,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 357,
+                            "endIndex": 488,
+                            "textRun": {
+                                "content": "When you are satisfied, paste the graph into a simple document and list the tools or libraries you used to create it and upload to ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 488,
+                            "endIndex": 492,
+                            "textRun": {
+                                "content": "loop",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 492,
+                            "endIndex": 496,
+                            "textRun": {
+                                "content": ".  \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 496,
+                "endIndex": 497,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 496,
+                            "endIndex": 497,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 497,
+                "endIndex": 524,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 497,
+                            "endIndex": 524,
+                            "textRun": {
+                                "content": "DataSampler: Jittery lines\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.y90u6ii37hxl",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 524,
+                "endIndex": 526,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 524,
+                            "endIndex": 525,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.v8vdp2plglyw",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 525,
+                            "endIndex": 526,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 526,
+                "endIndex": 623,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 526,
+                            "endIndex": 532,
+                            "textRun": {
+                                "content": "Data: ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 532,
+                            "endIndex": 622,
+                            "textRun": {
+                                "content": "https://raw.githubusercontent.com/suzannelittle/ca682i/master/data/sampler/DataSampler.csv",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://raw.githubusercontent.com/suzannelittle/ca682i/master/data/sampler/DataSampler.csv"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 622,
+                            "endIndex": 623,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 623,
+                "endIndex": 710,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 623,
+                            "endIndex": 629,
+                            "textRun": {
+                                "content": "Hint: ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 629,
+                            "endIndex": 709,
+                            "textRun": {
+                                "content": "https://support.google.com/docs/answer/9085334?co=GENIE.Platform%3DDesktop&hl=en",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://support.google.com/docs/answer/9085334?co=GENIE.Platform%3DDesktop&hl=en"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 709,
+                            "endIndex": 710,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 710,
+                "endIndex": 711,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 710,
+                            "endIndex": 711,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 711,
+                "endIndex": 774,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 711,
+                            "endIndex": 774,
+                            "textRun": {
+                                "content": "Data Sampler: The random beauty of fruit (and some vegetables)\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.hhwesxkxw6n3",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 774,
+                "endIndex": 776,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 774,
+                            "endIndex": 775,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.8g6eu4h3s0w7",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 775,
+                            "endIndex": 776,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 776,
+                "endIndex": 873,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 776,
+                            "endIndex": 782,
+                            "textRun": {
+                                "content": "Data: ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 782,
+                            "endIndex": 872,
+                            "textRun": {
+                                "content": "https://raw.githubusercontent.com/suzannelittle/ca682i/master/data/sampler/DataSampler.csv",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://raw.githubusercontent.com/suzannelittle/ca682i/master/data/sampler/DataSampler.csv"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 872,
+                            "endIndex": 873,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 873,
+                "endIndex": 912,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 873,
+                            "endIndex": 912,
+                            "textRun": {
+                                "content": "Can you see a problem with the legend?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 912,
+                "endIndex": 913,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 912,
+                            "endIndex": 913,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 913,
+                "endIndex": 1368,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 913,
+                            "endIndex": 1368,
+                            "textRun": {
+                                "content": "Hint: I used bokeh to create this. I wanted to do this chart in Google Sheets or Excel but it doesn’t seem to be possible. You can get different coloured dots for each category using a Bubble Chart type but the default bubble size is quite large and there isn’t any way to reduce the size. Assigning the same size to all bubbles by inserting a column “Size” with all values of 1 doesn’t reduce the actual display size of the bubble. See my attempt below.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1368,
+                "endIndex": 1370,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1368,
+                            "endIndex": 1369,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.dl6nvwlszchr",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1369,
+                            "endIndex": 1370,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1370,
+                "endIndex": 1429,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1370,
+                            "endIndex": 1429,
+                            "textRun": {
+                                "content": "Fig: a pretty terrible scatterplot using the data sampler.\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1429,
+                "endIndex": 1430,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1429,
+                            "endIndex": 1430,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1430,
+                "endIndex": 1545,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1430,
+                            "endIndex": 1545,
+                            "textRun": {
+                                "content": "It is actually possible to create a coloured scatterplot in Google or Excel. Can you suggest how it would be done?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1545,
+                "endIndex": 1546,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1545,
+                            "endIndex": 1546,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1546,
+                "endIndex": 1547,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1546,
+                            "endIndex": 1547,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1547,
+                "endIndex": 1549,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1547,
+                            "endIndex": 1548,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1548,
+                            "endIndex": 1549,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.9jgtt22v5m2i",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1549,
+                "endIndex": 1574,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1549,
+                            "endIndex": 1574,
+                            "textRun": {
+                                "content": "Names starting with Alex\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.t2wwvtafwv3j",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1574,
+                "endIndex": 1576,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1574,
+                            "endIndex": 1575,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.c09kv4fkri6b",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1575,
+                            "endIndex": 1576,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1576,
+                "endIndex": 1605,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1576,
+                            "endIndex": 1605,
+                            "textRun": {
+                                "content": "This ones a little trickier.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1605,
+                "endIndex": 1676,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1605,
+                            "endIndex": 1611,
+                            "textRun": {
+                                "content": "Data: ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1611,
+                            "endIndex": 1675,
+                            "textRun": {
+                                "content": "https://github.com/suzannelittle/ca682i/tree/master/data/usnames",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://github.com/suzannelittle/ca682i/tree/master/data/usnames"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1675,
+                            "endIndex": 1676,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1676,
+                "endIndex": 1815,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1676,
+                            "endIndex": 1766,
+                            "textRun": {
+                                "content": "Hint: I used seaborn. To get just the names starting with Alex you can use the following `",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1766,
+                            "endIndex": 1812,
+                            "textRun": {
+                                "content": "names = df[((df.name.str.startswith(\"Alex\")))]",
+                                "textStyle": {
+                                    "weightedFontFamily": {
+                                        "fontFamily": "Courier New",
+                                        "weight": 400
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1812,
+                            "endIndex": 1815,
+                            "textRun": {
+                                "content": "`.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1815,
+                "endIndex": 1816,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1815,
+                            "endIndex": 1816,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1816,
+                "endIndex": 1817,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1816,
+                            "endIndex": 1817,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1817,
+                "endIndex": 1818,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1817,
+                            "endIndex": 1818,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1818,
+                "endIndex": 1819,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1818,
+                            "endIndex": 1819,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "revisionId": "ALBJ4LuMeM4RA4slRaciTESTm_HSvpl_bKhqMFHto0YTi_ryTMznA913e-gZGpbn1c5wuYH-wJXSBQAP0p5Bvg",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "inlineObjects": {
+        "kix.8g6eu4h3s0w7": {
+            "objectId": "kix.8g6eu4h3s0w7",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXeDB_0L1U-plS6hRovHjPPImYtCWUsxTiZQKo39-Xwf8ieABqNO9qtxytr6H7RPOHHtXNds9XU3-JM_gMJhYXqlb2__PXE2B1CfKNJuwfnYBaQGYCtVGCHHKodkriYcCFQcrcel8OOP975V7SqhaeAGfAQG?key=bmDAs5YEvsdwwhO1FvMKlA",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 443,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.c09kv4fkri6b": {
+            "objectId": "kix.c09kv4fkri6b",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXeRnN1Jarwjn1xz5j1ZHqN-V5K3POTIUBOzQAjPHScAyQQU2igMgInLkAlnaSBE_fEJwfQPKGOjcqaPmxQI0-AQ-urxoOjRYVsu4aaBUfGsQjau_SwmfRuyxPJZFXA-IS6QjK5w6cKoqF4w8ti49DweUHM?key=bmDAs5YEvsdwwhO1FvMKlA",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 228,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 354.75,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.dl6nvwlszchr": {
+            "objectId": "kix.dl6nvwlszchr",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXcbMj8L3JXxo2o7MaqLoGfbMh-AuHvdNV6uwg3bfzhlq3lRZzYFLwcNheDytHQaC9iYUHpfJpuzrvGTHscQbJnh-rkLCBH5he5wjAxNbbpOcHC-ytYi1IUjalBcjKgtJRy6oVpR1nmkk-leAdro13kKEWhE?key=bmDAs5YEvsdwwhO1FvMKlA",
+                        "cropProperties": {}
+                    },
+                    "title": "Chart",
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 279,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.v8vdp2plglyw": {
+            "objectId": "kix.v8vdp2plglyw",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXeQb72gw5depJV56yQrD6ztyHE3qXTUwJVl2eJc_FDw-IAQ-XOCZe7dStxNTATAQhQ8zxEta6Zdt1oqDsphq-IC9e9fm7yjx4wGG1QMk-o1whK6Y_g8pBPxXdhJTI4qwCkRI7txoDkT8BjuCrVWughwQHnV?key=bmDAs5YEvsdwwhO1FvMKlA",
+                        "cropProperties": {}
+                    },
+                    "title": "Chart",
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 279,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        }
+    },
+    "documentId": "1nfoDqwpCnCfXKDyYQ0GozJ7dq5YWXXES9wCcGkcjZxk"
+}

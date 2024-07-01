@@ -1,0 +1,3490 @@
+{
+    "title": "07 Big Data",
+    "body": {
+        "content": [
+            {
+                "endIndex": 1,
+                "sectionBreak": {
+                    "sectionStyle": {
+                        "columnSeparatorStyle": "NONE",
+                        "contentDirection": "LEFT_TO_RIGHT",
+                        "sectionType": "CONTINUOUS"
+                    }
+                }
+            },
+            {
+                "startIndex": 1,
+                "endIndex": 10,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1,
+                            "endIndex": 10,
+                            "textRun": {
+                                "content": "Big Data\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.vany23ko44a",
+                        "namedStyleType": "HEADING_2",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 10,
+                "endIndex": 48,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 10,
+                            "endIndex": 26,
+                            "textRun": {
+                                "content": "Suzanne Little, ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 26,
+                            "endIndex": 47,
+                            "textRun": {
+                                "content": "suzanne.little@dcu.ie",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "mailto:suzanne.little@dcu.ie"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 47,
+                            "endIndex": 48,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 48,
+                "endIndex": 49,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 48,
+                            "endIndex": 49,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 49,
+                "endIndex": 51,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 49,
+                            "endIndex": 50,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.8o3l11vdr4j",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 50,
+                            "endIndex": 51,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 51,
+                "endIndex": 109,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 51,
+                            "endIndex": 108,
+                            "textRun": {
+                                "content": "http://www.ibmbigdatahub.com/infographic/four-vs-big-data",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "green": 0.5921569,
+                                                "blue": 0.654902
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://www.ibmbigdatahub.com/infographic/four-vs-big-data"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 108,
+                            "endIndex": 109,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 109,
+                "endIndex": 110,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 109,
+                            "endIndex": 110,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 110,
+                "endIndex": 325,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 110,
+                            "endIndex": 325,
+                            "textRun": {
+                                "content": "Review the slides and video to see what qualifies as “big” data and to learn about the 3Vs - Volume, Variety and Velocity (optionally including Veracity!). Here we look at some sources and consequences of big data.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 325,
+                "endIndex": 326,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 325,
+                            "endIndex": 326,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 326,
+                "endIndex": 361,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 326,
+                            "endIndex": 339,
+                            "textRun": {
+                                "content": "According to ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 339,
+                            "endIndex": 359,
+                            "textRun": {
+                                "content": "Subrahmanyam, (2008)",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.sciencedirect.com/science/article/pii/S2214845019302650"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 359,
+                            "endIndex": 361,
+                            "textRun": {
+                                "content": ":\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceBelow": {
+                            "unit": "PT"
+                        },
+                        "avoidWidowAndOrphan": false,
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 361,
+                "endIndex": 786,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 361,
+                            "endIndex": 786,
+                            "textRun": {
+                                "content": "“First, there is human-generated data via social media, and on various online forums, which can be analyzed using standard tools for text analysis. Second, there is process generated data, via the act of purchases and sales, such as credit card receipts, supermarket scanners and so on. Finally, there is machine-generated data, such as tracking GPS movements of delivery trucks, and satellite-based images of parking lots.”\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceBelow": {
+                            "magnitude": 16,
+                            "unit": "PT"
+                        },
+                        "indentFirstLine": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "indentEnd": {
+                            "magnitude": 54.64960629921262,
+                            "unit": "PT"
+                        },
+                        "avoidWidowAndOrphan": false,
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 786,
+                "endIndex": 896,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 786,
+                            "endIndex": 896,
+                            "textRun": {
+                                "content": "Here are three examples of activities or application domains that generate big data. Can you think of others?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 896,
+                "endIndex": 897,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 896,
+                            "endIndex": 897,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 897,
+                "endIndex": 899,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 897,
+                            "endIndex": 898,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 898,
+                            "endIndex": 899,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.bvrn1e1c5hor",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 899,
+                "endIndex": 922,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 899,
+                            "endIndex": 922,
+                            "textRun": {
+                                "content": "1. The Internet Minute\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.68dhjz55gyk6",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 922,
+                "endIndex": 923,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 922,
+                            "endIndex": 923,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 923,
+                "endIndex": 1253,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 923,
+                            "endIndex": 1253,
+                            "textRun": {
+                                "content": "Internet activity whether eCommerce, entertainment or social media is a rich source of data that is high volume, high velocity and high variety. The graphic below shows some of the activity that occurs each minute (24 hours a day!) in 2020. Can you find some of the graphics from earlier years and see what services have changed?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1253,
+                "endIndex": 1255,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1253,
+                            "endIndex": 1254,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.7m1vdwfohfbj",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1254,
+                            "endIndex": 1255,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceBelow": {
+                            "magnitude": 16,
+                            "unit": "PT"
+                        },
+                        "avoidWidowAndOrphan": false,
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1255,
+                "endIndex": 1299,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1255,
+                            "endIndex": 1291,
+                            "textRun": {
+                                "content": "What happens in an Internet minute [",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1291,
+                            "endIndex": 1297,
+                            "textRun": {
+                                "content": "Source",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.allaccess.com/merge/archive/31294/infographic-what-happens-in-an-int"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1297,
+                            "endIndex": 1299,
+                            "textRun": {
+                                "content": "]\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1299,
+                "endIndex": 1300,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1299,
+                            "endIndex": 1300,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1300,
+                "endIndex": 1302,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1300,
+                            "endIndex": 1301,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1301,
+                            "endIndex": 1302,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.r0wio64h0xa9",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1302,
+                "endIndex": 1327,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1302,
+                            "endIndex": 1327,
+                            "textRun": {
+                                "content": "2. Instrumented Vehicles\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.7qxhm8fjdohf",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1327,
+                "endIndex": 1682,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1327,
+                            "endIndex": 1391,
+                            "textRun": {
+                                "content": "YouTube has 500 hours of video uploaded per minute according to ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1391,
+                            "endIndex": 1401,
+                            "textRun": {
+                                "content": "Tubefilter",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.tubefilter.com/2019/05/07/number-hours-video-uploaded-to-youtube-per-minute/"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1401,
+                            "endIndex": 1619,
+                            "textRun": {
+                                "content": ". This ranges from cat videos to twitch streams to tutorials to original content, trailers and music videos. This is a clear example of “big data”, high volume (new content is added 24/7), high velocity (that’s over 3 ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 1619,
+                            "endIndex": 1624,
+                            "textRun": {
+                                "content": "years",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 1624,
+                            "endIndex": 1682,
+                            "textRun": {
+                                "content": " worth of video each hour!) and high variety of content. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceBelow": {
+                            "magnitude": 16,
+                            "unit": "PT"
+                        },
+                        "avoidWidowAndOrphan": false,
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 1682,
+                "endIndex": 2318,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 1682,
+                            "endIndex": 2318,
+                            "textRun": {
+                                "content": "A source of big data that you may not have considered is the transport you use. Instrumented vehicles are used to develop advanced driver assistance and safety systems (Zhu et al, 2019). These cars have 6-10 cameras, radar and/or lidar sensors, accelerometers, pressure sensors and other engine sensors. When a car is sent out to record a scenario (such as a highway driving at varying light levels) then high quality video is recorded and between 10-50TB of data is captured per vehicle per day of operation (that is an eight hour window). This is normally high-definition video that then needs to be annotated in exhaustive detail.  \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2318,
+                "endIndex": 2319,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2318,
+                            "endIndex": 2319,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2319,
+                "endIndex": 2321,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2319,
+                            "endIndex": 2320,
+                            "inlineObjectElement": {
+                                "inlineObjectId": "kix.y6q2unmif5p3",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2320,
+                            "endIndex": 2321,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2321,
+                "endIndex": 2391,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2321,
+                            "endIndex": 2383,
+                            "textRun": {
+                                "content": "Instrumented vehicle as part of the EU H2020 VI-DAS project, [",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2383,
+                            "endIndex": 2389,
+                            "textRun": {
+                                "content": "Source",
+                                "textStyle": {
+                                    "italic": true,
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://vi-das.eu"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2389,
+                            "endIndex": 2391,
+                            "textRun": {
+                                "content": "]\n",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "CENTER",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2391,
+                "endIndex": 2392,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2391,
+                            "endIndex": 2392,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2392,
+                "endIndex": 2588,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2392,
+                            "endIndex": 2404,
+                            "textRun": {
+                                "content": "Similarly a ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2404,
+                            "endIndex": 2415,
+                            "textRun": {
+                                "content": "2016 survey",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.oliverwyman.com/our-expertise/insights/2016/apr/mro-survey-2016.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2415,
+                            "endIndex": 2588,
+                            "textRun": {
+                                "content": " predicted a massive increase in the amount of data generated from planes and some estimates say that a single jet engine can produce 30TB of data from a 30 minute flight. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2588,
+                "endIndex": 2589,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2588,
+                            "endIndex": 2589,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2589,
+                "endIndex": 2774,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2589,
+                            "endIndex": 2774,
+                            "textRun": {
+                                "content": "Data from transportation is clearly high volume, high velocity and also high variety. It can include numeric data from sensors, video, audio communications and other transaction data. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2774,
+                "endIndex": 2775,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2774,
+                            "endIndex": 2775,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2775,
+                "endIndex": 2777,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2775,
+                            "endIndex": 2776,
+                            "pageBreak": {
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2776,
+                            "endIndex": 2777,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.um8xj3yzxtfw",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2777,
+                "endIndex": 2803,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2777,
+                            "endIndex": 2803,
+                            "textRun": {
+                                "content": "3. The NY Stock Exchange \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.a6l68wvwydny",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 2803,
+                "endIndex": 3325,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 2803,
+                            "endIndex": 2848,
+                            "textRun": {
+                                "content": "Financial transactions, such as those on the ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2848,
+                            "endIndex": 2871,
+                            "textRun": {
+                                "content": "New York Stock Exchange",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.investopedia.com/terms/n/nyse.asp"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2871,
+                            "endIndex": 2906,
+                            "textRun": {
+                                "content": ", where on average between one and ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 2906,
+                            "endIndex": 2941,
+                            "textRun": {
+                                "content": "six billion shares are traded daily",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.investopedia.com/terms/n/nyse.asp"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 2941,
+                            "endIndex": 3325,
+                            "textRun": {
+                                "content": ", are also a common source of big data. The transaction data, volumes, prices, and timings all form a very large dataset. In addition researchers have tried to link share prices or activity with newspaper articles (Tetlock, 2007), tweets (Si et al, 2013), noise on the trading floor (Cocal and Shumway, 2001) and emotional levels in conference calls (Mayew and Venkatachalam, 2012). \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3325,
+                "endIndex": 3326,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3325,
+                            "endIndex": 3326,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3326,
+                "endIndex": 3484,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3326,
+                            "endIndex": 3484,
+                            "textRun": {
+                                "content": "This data is particularly high velocity as trades occur continuously but also very high volume, and when combined with outside sources high variety as well. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3484,
+                "endIndex": 3485,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3484,
+                            "endIndex": 3485,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3485,
+                "endIndex": 3499,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3485,
+                            "endIndex": 3499,
+                            "textRun": {
+                                "content": "Consequences?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.z6l5fr4gkm3e",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3499,
+                "endIndex": 3500,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3499,
+                            "endIndex": 3500,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3500,
+                "endIndex": 3681,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3500,
+                            "endIndex": 3681,
+                            "textRun": {
+                                "content": "Now that we’ve established that big data has high volume, high velocity and high variety, what does this mean for our ability to process big data and why would big data be useful? \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3681,
+                "endIndex": 3682,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3681,
+                            "endIndex": 3682,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 3682,
+                "endIndex": 4119,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 3682,
+                            "endIndex": 4053,
+                            "textRun": {
+                                "content": "A simple method for evaluating if you are dealing with a big data set is to try and open the data using a personal computer system, say in a spreadsheet programme or even a text editor. If your system freezes with an error, crashes or is otherwise very slow to respond then you’ve likely reached the working memory limits of your programme. High volume data is generally ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4053,
+                            "endIndex": 4116,
+                            "textRun": {
+                                "content": "difficult or impossible to open in the memory available on a PC",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4116,
+                            "endIndex": 4119,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4119,
+                "endIndex": 4120,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4119,
+                            "endIndex": 4120,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4120,
+                "endIndex": 4484,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4120,
+                            "endIndex": 4436,
+                            "textRun": {
+                                "content": "The high velocity of big data is usually seen in streaming data. That is, new data is constantly being generated and added to the current pile of information to be processed. Therefore programmes for reading or analysing the data need to be able to handle a dynamic data stack and should process the new information ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4436,
+                            "endIndex": 4481,
+                            "textRun": {
+                                "content": "fast enough to be able to use the conclusions",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4481,
+                            "endIndex": 4484,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4484,
+                "endIndex": 4485,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4484,
+                            "endIndex": 4485,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4485,
+                "endIndex": 4856,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4485,
+                            "endIndex": 4583,
+                            "textRun": {
+                                "content": "Finally, the variety of big data creates some practical challenges. The analyst needs to consider ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 4583,
+                            "endIndex": 4620,
+                            "textRun": {
+                                "content": "how to process different data formats",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 4620,
+                            "endIndex": 4856,
+                            "textRun": {
+                                "content": " (trades, tweets, images, audio recordings, lidar), how to extract the relevant descriptions from this data (often called feature engineering) and then choose appropriate machine learning models that can handle multivariate data sets. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4856,
+                "endIndex": 4857,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4856,
+                            "endIndex": 4857,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 4857,
+                "endIndex": 5186,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 4857,
+                            "endIndex": 5186,
+                            "textRun": {
+                                "content": "There are ways to work around the data limits of standard programmes. Working in batches, filtering unneeded data entries using a different application or purchasing more memory are all effective workarounds. In addition, there are specific tools that aim to handle big data and we’ll look at some of these later in the course. \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "alignment": "JUSTIFIED",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5186,
+                "endIndex": 5187,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5186,
+                            "endIndex": 5187,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5187,
+                "endIndex": 5244,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5187,
+                            "endIndex": 5244,
+                            "textRun": {
+                                "content": "But what about the real-world consequences of big data? \n",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5244,
+                "endIndex": 5245,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5244,
+                            "endIndex": 5245,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5245,
+                "endIndex": 5411,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5245,
+                            "endIndex": 5250,
+                            "textRun": {
+                                "content": "Read ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 5250,
+                            "endIndex": 5262,
+                            "textRun": {
+                                "content": "this article",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://theconversation.com/six-ways-and-counting-that-big-data-systems-are-harming-society-88660"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 5262,
+                            "endIndex": 5392,
+                            "textRun": {
+                                "content": " that provides a counter-narrative to the “promise of big data” articles and compare with statements from this overview of a 2013 ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 5392,
+                            "endIndex": 5408,
+                            "textRun": {
+                                "content": "book on big data",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "http://www.big-data-book.com/on-the-book"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 5408,
+                            "endIndex": 5411,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5411,
+                "endIndex": 5412,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5411,
+                            "endIndex": 5412,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5412,
+                "endIndex": 5619,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5412,
+                            "endIndex": 5619,
+                            "textRun": {
+                                "content": "Like many aspects of technology (AI, Machine Learning, genetic testing, e-finance) there are positive and negative consequences to how we choose to use it. Consider the following statements about big data: \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5619,
+                "endIndex": 5620,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5619,
+                            "endIndex": 5620,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 5620,
+                "endIndex": 5739,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5620,
+                            "endIndex": 5739,
+                            "textRun": {
+                                "content": "Big data allows us to make more personalised decisions like individualised health care and other customised solutions.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.aifq3cd15pev",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 5739,
+                "endIndex": 5864,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5739,
+                            "endIndex": 5864,
+                            "textRun": {
+                                "content": "Big data lets us optimise many traditional processes to provide better services, more efficiently and with greater benefits.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.aifq3cd15pev",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 5864,
+                "endIndex": 5981,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5864,
+                            "endIndex": 5981,
+                            "textRun": {
+                                "content": "“Privacy is harder to protect because the traditional legal and technical mechanisms don’t work well with big data.”\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.aifq3cd15pev",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 5981,
+                "endIndex": 6054,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 5981,
+                            "endIndex": 6054,
+                            "textRun": {
+                                "content": "Big data is making us safer, smarter and better prepared for the future.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "pageBreakBefore": false
+                    },
+                    "bullet": {
+                        "listId": "kix.aifq3cd15pev",
+                        "textStyle": {}
+                    }
+                }
+            },
+            {
+                "startIndex": 6054,
+                "endIndex": 6055,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6054,
+                            "endIndex": 6055,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6055,
+                "endIndex": 6157,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6055,
+                            "endIndex": 6063,
+                            "textRun": {
+                                "content": "Discuss:",
+                                "textStyle": {
+                                    "bold": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6063,
+                            "endIndex": 6157,
+                            "textRun": {
+                                "content": " Which statements do you agree with? What are your concerns about how big data might be used?\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6157,
+                "endIndex": 6188,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6157,
+                            "endIndex": 6188,
+                            "textRun": {
+                                "content": "References and further reading\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "headingId": "h.m8kpj6hx4ubn",
+                        "namedStyleType": "HEADING_3",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6188,
+                "endIndex": 6189,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6188,
+                            "endIndex": 6189,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6189,
+                "endIndex": 6291,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6189,
+                            "endIndex": 6246,
+                            "textRun": {
+                                "content": "Coval, J.D. and Shumway, T., 2001. Is sound just noise?. ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6246,
+                            "endIndex": 6268,
+                            "textRun": {
+                                "content": "The Journal of Finance",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6268,
+                            "endIndex": 6291,
+                            "textRun": {
+                                "content": ", 56(5), pp.1887-1910.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6291,
+                "endIndex": 6292,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6291,
+                            "endIndex": 6292,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6292,
+                "endIndex": 6405,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6292,
+                            "endIndex": 6329,
+                            "textRun": {
+                                "content": "Insights, S. and Insights, B., 2020. ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6329,
+                            "endIndex": 6368,
+                            "textRun": {
+                                "content": "Big Data: What It Is And Why It Matters",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6368,
+                            "endIndex": 6398,
+                            "textRun": {
+                                "content": ". [online] Sas.com. Available ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6398,
+                            "endIndex": 6402,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.sas.com/en_us/insights/big-data/what-is-big-data.html"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6402,
+                            "endIndex": 6405,
+                            "textRun": {
+                                "content": ". \n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6405,
+                "endIndex": 6406,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6405,
+                            "endIndex": 6406,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6406,
+                "endIndex": 6532,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6406,
+                            "endIndex": 6480,
+                            "textRun": {
+                                "content": "Lee, C.H. and Yoon, H.J., 2017. Medical big data: promise and challenges. ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6480,
+                            "endIndex": 6517,
+                            "textRun": {
+                                "content": "Kidney research and clinical practice",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6517,
+                            "endIndex": 6532,
+                            "textRun": {
+                                "content": ", 36 (1), p.3.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6532,
+                "endIndex": 6533,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6532,
+                            "endIndex": 6533,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6533,
+                "endIndex": 6691,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6533,
+                            "endIndex": 6651,
+                            "textRun": {
+                                "content": "Mayew, W.J. and Venkatachalam, M., 2012. The power of voice: Managerial affective states and future firm performance. ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6651,
+                            "endIndex": 6673,
+                            "textRun": {
+                                "content": "The Journal of Finance",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6673,
+                            "endIndex": 6691,
+                            "textRun": {
+                                "content": ", 67(1), pp.1-43.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6691,
+                "endIndex": 6692,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6691,
+                            "endIndex": 6692,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6692,
+                "endIndex": 6959,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6692,
+                            "endIndex": 6833,
+                            "textRun": {
+                                "content": "Si, J., Mukherjee, A., Liu, B., Li, Q., Li, H. and Deng, X., 2013, August. Exploiting topic based twitter sentiment for stock prediction. In ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 6833,
+                            "endIndex": 6920,
+                            "textRun": {
+                                "content": "Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 6920,
+                            "endIndex": 6959,
+                            "textRun": {
+                                "content": " (Volume 2: Short Papers) (pp. 24-29).\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6959,
+                "endIndex": 6960,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6959,
+                            "endIndex": 6960,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 6960,
+                "endIndex": 7091,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 6960,
+                            "endIndex": 7085,
+                            "textRun": {
+                                "content": "Subrahmanyam, A., 2019. Big data in finance: Evidence and challenges *Borsa Istanbul Review*, *19*(4), pp.283-287. Available ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 7085,
+                            "endIndex": 7089,
+                            "textRun": {
+                                "content": "here",
+                                "textStyle": {
+                                    "underline": true,
+                                    "foregroundColor": {
+                                        "color": {
+                                            "rgbColor": {
+                                                "red": 0.06666667,
+                                                "green": 0.33333334,
+                                                "blue": 0.8
+                                            }
+                                        }
+                                    },
+                                    "link": {
+                                        "url": "https://www.sciencedirect.com/science/article/pii/S2214845019302650"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 7089,
+                            "endIndex": 7091,
+                            "textRun": {
+                                "content": ".\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 7091,
+                "endIndex": 7092,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 7091,
+                            "endIndex": 7092,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 7092,
+                "endIndex": 7235,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 7092,
+                            "endIndex": 7190,
+                            "textRun": {
+                                "content": "Tetlock, P.C., 2007. Giving content to investor sentiment: The role of media in the stock market. ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 7190,
+                            "endIndex": 7212,
+                            "textRun": {
+                                "content": "The Journal of finance",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 7212,
+                            "endIndex": 7235,
+                            "textRun": {
+                                "content": ", 62(3), pp.1139-1168.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 7235,
+                "endIndex": 7236,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 7235,
+                            "endIndex": 7236,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 7236,
+                "endIndex": 7438,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 7236,
+                            "endIndex": 7362,
+                            "textRun": {
+                                "content": "Zhu, L., Yu, F.R., Wang, Y., Ning, B. and Tang, T., 2018. Big data analytics in intelligent transportation systems: A survey. ",
+                                "textStyle": {}
+                            }
+                        },
+                        {
+                            "startIndex": 7362,
+                            "endIndex": 7417,
+                            "textRun": {
+                                "content": "IEEE Transactions on Intelligent Transportation Systems",
+                                "textStyle": {
+                                    "italic": true
+                                }
+                            }
+                        },
+                        {
+                            "startIndex": 7417,
+                            "endIndex": 7438,
+                            "textRun": {
+                                "content": ", 20(1), pp.383-398.\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "pageBreakBefore": false
+                    }
+                }
+            },
+            {
+                "startIndex": 7438,
+                "endIndex": 7439,
+                "paragraph": {
+                    "elements": [
+                        {
+                            "startIndex": 7438,
+                            "endIndex": 7439,
+                            "textRun": {
+                                "content": "\n",
+                                "textStyle": {}
+                            }
+                        }
+                    ],
+                    "paragraphStyle": {
+                        "namedStyleType": "NORMAL_TEXT",
+                        "direction": "LEFT_TO_RIGHT",
+                        "spacingMode": "NEVER_COLLAPSE",
+                        "spaceBelow": {
+                            "magnitude": 16,
+                            "unit": "PT"
+                        },
+                        "avoidWidowAndOrphan": false,
+                        "pageBreakBefore": false
+                    }
+                }
+            }
+        ]
+    },
+    "documentStyle": {
+        "background": {
+            "color": {
+                "color": {
+                    "rgbColor": {
+                        "red": 1,
+                        "green": 1,
+                        "blue": 1
+                    }
+                }
+            }
+        },
+        "pageNumberStart": 1,
+        "marginTop": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginBottom": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginRight": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "marginLeft": {
+            "magnitude": 72.00000000000001,
+            "unit": "PT"
+        },
+        "pageSize": {
+            "height": {
+                "magnitude": 841.8897637795277,
+                "unit": "PT"
+            },
+            "width": {
+                "magnitude": 595.2755905511812,
+                "unit": "PT"
+            }
+        },
+        "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+        },
+        "useCustomHeaderFooterMargins": true
+    },
+    "namedStyles": {
+        "styles": [
+            {
+                "namedStyleType": "NORMAL_TEXT",
+                "textStyle": {
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strikethrough": false,
+                    "smallCaps": false,
+                    "backgroundColor": {},
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {}
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    },
+                    "baselineOffset": "NONE"
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "alignment": "START",
+                    "lineSpacing": 115,
+                    "direction": "LEFT_TO_RIGHT",
+                    "spacingMode": "COLLAPSE_LISTS",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "unit": "PT"
+                    },
+                    "borderBetween": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderTop": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderBottom": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderLeft": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "borderRight": {
+                        "color": {},
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "padding": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID"
+                    },
+                    "indentFirstLine": {
+                        "unit": "PT"
+                    },
+                    "indentStart": {
+                        "unit": "PT"
+                    },
+                    "indentEnd": {
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": false,
+                    "keepWithNext": false,
+                    "avoidWidowAndOrphan": true,
+                    "shading": {
+                        "backgroundColor": {}
+                    },
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_1",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 20,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_2",
+                "textStyle": {
+                    "bold": false,
+                    "fontSize": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 18,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 6,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_3",
+                "textStyle": {
+                    "bold": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.2627451,
+                                "green": 0.2627451,
+                                "blue": 0.2627451
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_4",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 14,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_5",
+                "textStyle": {
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "HEADING_6",
+                "textStyle": {
+                    "italic": true,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 11,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "magnitude": 12,
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 4,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "TITLE",
+                "textStyle": {
+                    "fontSize": {
+                        "magnitude": 26,
+                        "unit": "PT"
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 3,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            },
+            {
+                "namedStyleType": "SUBTITLE",
+                "textStyle": {
+                    "italic": false,
+                    "foregroundColor": {
+                        "color": {
+                            "rgbColor": {
+                                "red": 0.4,
+                                "green": 0.4,
+                                "blue": 0.4
+                            }
+                        }
+                    },
+                    "fontSize": {
+                        "magnitude": 15,
+                        "unit": "PT"
+                    },
+                    "weightedFontFamily": {
+                        "fontFamily": "Arial",
+                        "weight": 400
+                    }
+                },
+                "paragraphStyle": {
+                    "namedStyleType": "NORMAL_TEXT",
+                    "direction": "LEFT_TO_RIGHT",
+                    "spaceAbove": {
+                        "unit": "PT"
+                    },
+                    "spaceBelow": {
+                        "magnitude": 16,
+                        "unit": "PT"
+                    },
+                    "keepLinesTogether": true,
+                    "keepWithNext": true,
+                    "pageBreakBefore": false
+                }
+            }
+        ]
+    },
+    "lists": {
+        "kix.aifq3cd15pev": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.m6gjiw3i88qw": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        },
+        "kix.sp7qk3eb085u": {
+            "listProperties": {
+                "nestingLevels": [
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%0.",
+                        "indentFirstLine": {
+                            "magnitude": 18,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 36,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%1.",
+                        "indentFirstLine": {
+                            "magnitude": 54,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 72,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%2.",
+                        "indentFirstLine": {
+                            "magnitude": 90,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 108,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%3.",
+                        "indentFirstLine": {
+                            "magnitude": 126,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 144,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%4.",
+                        "indentFirstLine": {
+                            "magnitude": 162,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 180,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%5.",
+                        "indentFirstLine": {
+                            "magnitude": 198,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 216,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "DECIMAL",
+                        "glyphFormat": "%6.",
+                        "indentFirstLine": {
+                            "magnitude": 234,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 252,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "START",
+                        "glyphType": "ALPHA",
+                        "glyphFormat": "%7.",
+                        "indentFirstLine": {
+                            "magnitude": 270,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 288,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    },
+                    {
+                        "bulletAlignment": "END",
+                        "glyphType": "ROMAN",
+                        "glyphFormat": "%8.",
+                        "indentFirstLine": {
+                            "magnitude": 306,
+                            "unit": "PT"
+                        },
+                        "indentStart": {
+                            "magnitude": 324,
+                            "unit": "PT"
+                        },
+                        "textStyle": {
+                            "underline": false
+                        },
+                        "startNumber": 1
+                    }
+                ]
+            }
+        }
+    },
+    "revisionId": "ALBJ4LtfoZPpzE-VI3_mOVltpAHgcpdjTYmOpYolL3zD4JO6iChe5DilVxBFssmziUXu-hspSvne2oWSdmmtyA",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "inlineObjects": {
+        "kix.7m1vdwfohfbj": {
+            "objectId": "kix.7m1vdwfohfbj",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXesAUybDXts-03TNosxOsC35pjRLS0gRxYAMOBMEIMj16jyvOvR0oKgzKUXM45Cjl2SJbEV3qHlu52cdsCvYehITDzpFgrXCw61JS09YgeHw-3MUYUQMdl-rhF5ALhN6eenAxqQfjwTrC0-R9y6WfS38Ax6?key=KBi7VjyPPdYSMoZCZ4Kpig",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 450,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 450,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.8o3l11vdr4j": {
+            "objectId": "kix.8o3l11vdr4j",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXdv3B5m8WIWVoCQsJC88Z0T210mXGRi0rFvQwxWGtjg444rnd3uVGvSJchnUG9yshq6PkYTDU4-V3o7nnr1Bz3SxRwFidfrszeC8FLfVnPiGak8T6NuPGkVlDyWaB-OK1u4JvjI60mB_Fe0jTYKBVpOS4MT?key=KBi7VjyPPdYSMoZCZ4Kpig",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 277,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 451.27559055118115,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 1.5,
+                        "unit": "PT"
+                    }
+                }
+            }
+        },
+        "kix.y6q2unmif5p3": {
+            "objectId": "kix.y6q2unmif5p3",
+            "inlineObjectProperties": {
+                "embeddedObject": {
+                    "imageProperties": {
+                        "contentUri": "https://lh7-eu.googleusercontent.com/docsz/AD_4nXclCPAc0tpGHqwvNPbuH-jEcie71tl2nD0lIl5rkBQMjiMDglXUYPGlD4rTt3WIF01aNM4sX-RmzIuHSBUJq3LyvjCGkXJRNvAIoBWlFKB43BjI6mCPrgUna_tHx7LErZhPpNkOPIzIYwn_UmlQ2ACNQSQl?key=KBi7VjyPPdYSMoZCZ4Kpig",
+                        "cropProperties": {}
+                    },
+                    "embeddedObjectBorder": {
+                        "color": {
+                            "color": {
+                                "rgbColor": {}
+                            }
+                        },
+                        "width": {
+                            "unit": "PT"
+                        },
+                        "dashStyle": "SOLID",
+                        "propertyState": "NOT_RENDERED"
+                    },
+                    "size": {
+                        "height": {
+                            "magnitude": 228.34634551495017,
+                            "unit": "PT"
+                        },
+                        "width": {
+                            "magnitude": 304.125,
+                            "unit": "PT"
+                        }
+                    },
+                    "marginTop": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginBottom": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginRight": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    },
+                    "marginLeft": {
+                        "magnitude": 9,
+                        "unit": "PT"
+                    }
+                }
+            }
+        }
+    },
+    "documentId": "1ziqAvuJX0Pt0qSL2Nou6PhDzVxO2QOX65WqH8GhZ-Hw"
+}
