@@ -56,7 +56,7 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
             presentation.save(newFile.replace(".pptx", ".pdf"), slides.export.SaveFormat.PDF)
     except Exception as e:
         print("Failed to download PDF version of", newFile)
-        print(e)
+        # print(e)
     
 def getId(url):
     temp = url.split("/")
