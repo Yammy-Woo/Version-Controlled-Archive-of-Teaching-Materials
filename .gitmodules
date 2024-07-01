@@ -1,1 +1,4 @@
 
+[submodule "public/published-materials"]
+	path = public/published-materials
+	url = https://gitlab.computing.dcu.ie/slittle/published-materials.git

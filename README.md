@@ -1,7 +1,7 @@
 ---
 title: 'README'
 documentId: 1EUPhMPvZHFv9v7sCwI-UvkQa1_j5cLilzyk0sF2P6TY
-revisionId: ALBJ4LtGY8HvcbHn2uGhApVZBGf5PG7lI8x6gK8JTcwMxitu_cenoDuMr3mKsaVazbW7fM6XeDYam5FMXrstEg
+revisionId: ALBJ4LvAT7XyiX8sAid9R75Tj96H7t0Isg0oogcXIxh5ft8FlZH3AVimVOXNJ_kzFuAKNW8SXdHscavX_74cmQ
 documentLink: https://docs.google.com/document/d/1EUPhMPvZHFv9v7sCwI-UvkQa1_j5cLilzyk0sF2P6TY/
 ---
   
@@ -634,7 +634,17 @@ This command collects data from various file types and places it in the training
 
 - Avoid using repeated file names in the Google Drive folder to prevent issues with file downloads.
 
-- After updating the documents, committing the changes and performing a git push is necessary for the image paths in Markdown files and .ipynb files to function correctly. This is because the paths are GitLab links and require the images to be uploaded to GitLab.
+- It is recommended to use the&nbsp;`DEST`&nbsp;option to specify the destination location when downloading or converting documents.
+
+   &nbsp;&nbsp;&nbsp;Manually changing the location of documents could result in broken links, which requires manual correction:
+
+   - Incorrect image paths
+
+      - Correction: Ensure that the source paths lead to the correct images in the&nbsp;`images`&nbsp;directory under the root repository directory.
+
+   - Incorrect local paths to documents
+
+      - Correction: Update the paths to the correct relative path to the linked document under the root repository directory.
 
 <a id="h.nzjcs9n8poqv" name="h.nzjcs9n8poqv"></a>
 

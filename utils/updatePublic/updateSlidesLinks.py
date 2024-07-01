@@ -9,6 +9,7 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
 
         updated = False
         publicLink = publicLink.rstrip(".git") + "/-/tree/main/"
+
     try:
         prs = Presentation(file)
 
@@ -18,16 +19,7 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
                     for paragraph in shape.text_frame.paragraphs:
                         for run in paragraph.runs:
                             if (run.hyperlink.address and re.search(r"https://(docs|drive).google.com/.*", run.hyperlink.address)):
-                                docId = None
-                                temp = run.hyperlink.address.split("/")
-                                if ("e" in temp):
-                                    docId = temp[6]
-                                elif (len(temp) >= 8):
-                                    docId = temp[7]
-                                elif (len(temp) >= 6):
-                                    docId = temp[5]
-                                elif (len(run.hyperlink.address.split("=")) >= 2):
-                                    docId = run.hyperlink.address.split("=")[1].replace("&usp", "")
+                                docId = getId(run.hyperlink.address)
                                 if docId is None: continue
 
                                 for material in allMaterials:
@@ -36,6 +28,21 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
                                             run.hyperlink.address = publicLink + material["public"][publicRepo]
                                             updated = True
                                             break
+                if shape.has_table:
+                    for row in shape.table.rows:
+                        for cell in row.cells:
+                            for paragraph in cell.text_frame.paragraphs:
+                                for run in paragraph.runs:
+                                    if (run.hyperlink.address and re.search(r"https://(docs|drive).google.com/.*", run.hyperlink.address)):
+                                        docId = getId(run.hyperlink.address)
+                                        if docId is None: continue
+
+                                        for material in allMaterials:
+                                            if (material["id"] == docId):
+                                                if "public" in material and publicRepo in material["public"]:
+                                                    run.hyperlink.address = publicLink + material["public"][publicRepo]
+                                                    updated = True
+                                                    break
         if updated:
             prs.save(newFile)
             print("Updated links in", newFile)
@@ -44,11 +51,24 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
         print("Failed to update links in", file)
 
     # Download PDF
-    # try:
-    #     with slides.Presentation(newFile) as presentation:
-    #         presentation.save(newFile.replace(".pptx", ".pdf"), slides.export.SaveFormat.PDF)
-    # except:
-    #     print("Failed to download PDF version of", newFile)
+    try:
+        with slides.Presentation(newFile) as presentation:
+            presentation.save(newFile.replace(".pptx", ".pdf"), slides.export.SaveFormat.PDF)
+    except Exception as e:
+        print("Failed to download PDF version of", newFile)
+        print(e)
     
+def getId(url):
+    temp = url.split("/")
+    if ("e" in temp):
+        return temp[6]
+    elif (len(temp) >= 8):
+        return temp[7]
+    elif (len(temp) >= 6):
+        return temp[5]
+    elif (len(url.split("=")) >= 2):
+        return url.split("=")[1].replace("&usp", "")
+    return None
+
 if __name__ == "__main__":
     updateSlidesLinks()
