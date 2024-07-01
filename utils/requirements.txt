@@ -1,5 +1,6 @@
+Aspose.Slides==24.6.0
 beautifulsoup4==4.12.3
-google_api_python_client==2.133.0
+google_api_python_client==2.135.0
 google_auth_oauthlib==1.2.0
 protobuf==3.20.3
 python_pptx==0.6.23
