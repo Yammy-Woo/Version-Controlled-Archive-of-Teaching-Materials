@@ -53,8 +53,10 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
 
     # Download PDF
     try:
+        # Remove previous PDF
         if os.path.exists(newFile.replace(".pptx", ".pdf")):
             os.remove(newFile.replace(".pptx", ".pdf"))
+        
         convert(newFile, "/".join(newFile.split("/")[:-1]))
     except Exception as e:
         print("Failed to download PDF version of", newFile)
