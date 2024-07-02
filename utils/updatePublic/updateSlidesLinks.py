@@ -1,10 +1,11 @@
 import json
 import re
+import os
 from pptx import Presentation
-import aspose.slides as slides
+from pptxtopdf import convert
 
 def updateSlidesLinks(publicRepo, publicLink, file, newFile):
-    with open("utils/make-scripts/allMaterials.json") as f:
+    with open("utils/make-scripts/allMaterials.json", encoding="utf8") as f:
         allMaterials = json.load(f)
 
         updated = False
@@ -52,11 +53,12 @@ def updateSlidesLinks(publicRepo, publicLink, file, newFile):
 
     # Download PDF
     try:
-        with slides.Presentation(newFile) as presentation:
-            presentation.save(newFile.replace(".pptx", ".pdf"), slides.export.SaveFormat.PDF)
+        if os.path.exists(newFile.replace(".pptx", ".pdf")):
+            os.remove(newFile.replace(".pptx", ".pdf"))
+        convert(newFile, "/".join(newFile.split("/")[:-1]))
     except Exception as e:
         print("Failed to download PDF version of", newFile)
-        # print(e)
+        print(e)
     
 def getId(url):
     temp = url.split("/")

@@ -89,7 +89,7 @@ def walkDirectory(dir, publicLink, publicRepo = None):
                 uploadImages(publicRepo, f)
                 changeImgPath(publicRepo, dir + f)
 
-            if (f.endswith(".pptx")):
+            elif (f.endswith(".pptx")):
                 updateSlidesLinks(publicRepo, publicLink, file, dir + f)
 
         elif os.path.isdir(dir + f) and f != "images":
@@ -149,7 +149,7 @@ def findPath(file):
     return None
 
 def changeImgPath(publicRepo, file, publicJson = None):
-    with open(file, newline="") as f:
+    with open(file, newline="", encoding="utf8") as f:
         lines = f.read()
         path = "../" * (len(file.split("/")) - 1) + "images/"
         matches = re.findall(r'!\[image\]\(.*images/.*\)', lines)
@@ -180,7 +180,7 @@ def changeImgPath(publicRepo, file, publicJson = None):
             if flag:
                 print(f"\nThe file {file} contains a link to {filePath}. Please modify the link if necessary.")
 
-        with open(file, "w") as f:
+        with open(file, "w", encoding="utf8") as f:
             f.write(lines)
 
 def findFile(target, folders):
