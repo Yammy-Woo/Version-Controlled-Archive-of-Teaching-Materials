@@ -1,9 +1,4 @@
----
-title: 'README'
-documentId: 1EUPhMPvZHFv9v7sCwI-UvkQa1_j5cLilzyk0sF2P6TY
-revisionId: ALBJ4LvAT7XyiX8sAid9R75Tj96H7t0Isg0oogcXIxh5ft8FlZH3AVimVOXNJ_kzFuAKNW8SXdHscavX_74cmQ
-documentLink: https://docs.google.com/document/d/1EUPhMPvZHFv9v7sCwI-UvkQa1_j5cLilzyk0sF2P6TY/
----
+This is a project I worked on during my third-year internship to streamline the organisation and publishing of teaching materials by automatically retrieving files from Google Drive and managing them in a Git repository. The system reduced manual work by allowing users to generate a version-controlled archive using simple Makefile commands. It also included tools for file processing, such as format conversion, broken link detection, and keyword search. I integrated Google APIs to access documents and used GitHub pipelines to automate the build and publishing process, improving efficiency and reliability.
   
 <a id="h.8z640jflh6ym" name="h.8z640jflh6ym"></a>
 
